@@ -1,0 +1,9 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+"44,100 Hz",525,2267,23.16,Reported
+"48,000 Hz",1709,2267,75.39,Reported
+"88,200 Hz",SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+"96,000 Hz",13,2267,0.57,Reported
+"176,400 Hz",0,2267,0,Zero
+"192,000 Hz",13,2267,0.57,Reported
+Other recorded value,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+Missing or inapplicable,0,2267,0,Zero

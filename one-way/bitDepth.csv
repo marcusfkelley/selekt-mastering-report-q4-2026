@@ -1,0 +1,6 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+16-bit,2218,2267,97.84,Reported
+24-bit,49,2267,2.16,Reported
+32-bit,0,2267,0,Zero
+Other recorded value,0,2267,0,Zero
+Missing or inapplicable,0,2267,0,Zero

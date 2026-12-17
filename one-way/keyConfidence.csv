@@ -1,0 +1,10 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+< 50,0,2267,0,Zero
+"[50, 52)",1605,2267,70.8,Reported
+"[52, 55)",625,2267,27.57,Reported
+"[55, 60)",SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+"[60, 70)",0,2267,0,Zero
+"[70, 80)",0,2267,0,Zero
+"[80, 90)",0,2267,0,Zero
+≥ 90,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+Missing or inapplicable,0,2267,0,Zero

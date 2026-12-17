@@ -1,0 +1,4 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+Four-phase BS.1770-5 true peak,2174,2267,95.9,Reported
+Other recorded value,0,2267,0,Zero
+Missing or inapplicable,93,2267,4.1,Reported

@@ -1,0 +1,5 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+Full-track PCM,2173,2267,95.85,Reported
+First 60 seconds PCM,0,2267,0,Zero
+Other recorded value,0,2267,0,Zero
+Missing or inapplicable,94,2267,4.15,Reported

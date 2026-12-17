@@ -1,0 +1,15 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+C,16,2267,0.71,Reported
+C sharp / D flat,15,2267,0.66,Reported
+D,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+D sharp / E flat,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+E,12,2267,0.53,Reported
+F,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+F sharp / G flat,10,2267,0.44,Reported
+G,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+G sharp / A flat,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+A sharp / B flat,11,2267,0.49,Reported
+B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+Other recorded value,0,2267,0,Zero
+Missing or inapplicable,2158,2267,95.19,Reported

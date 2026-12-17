@@ -1,0 +1,27 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+1A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+1B,0,2267,0,Zero
+2A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+2B,0,2267,0,Zero
+3A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+3B,0,2267,0,Zero
+4A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+4B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+5A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+5B,0,2267,0,Zero
+6A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+6B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+7A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+7B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+8A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+8B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+9A,10,2267,0.44,Reported
+9B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+10A,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+10B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+11A,10,2267,0.44,Reported
+11B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+12A,15,2267,0.66,Reported
+12B,SUPPRESSED,2267,SUPPRESSED,Withheld to protect a small cell
+Other recorded value,0,2267,0,Zero
+Missing or inapplicable,2158,2267,95.19,Reported

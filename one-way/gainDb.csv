@@ -1,0 +1,11 @@
+bin_or_value,n,denominator_all_qualifying_runs,percent_of_all_qualifying_runs,status
+< -12,0,2267,0,Zero
+"[-12, -6)",15,2267,0.66,Reported
+"[-6, -3)",120,2267,5.29,Reported
+"[-3, 0)",615,2267,27.13,Reported
+"[0, 3)",866,2267,38.2,Reported
+"[3, 6)",338,2267,14.91,Reported
+"[6, 9)",146,2267,6.44,Reported
+"[9, 12)",83,2267,3.66,Reported
+≥ 12,84,2267,3.71,Reported
+Missing or inapplicable,0,2267,0,Zero
