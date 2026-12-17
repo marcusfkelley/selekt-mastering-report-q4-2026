@@ -1,0 +1,17 @@
+field,denominator_basis,setting,n,denominator,percent
+profile,all qualifying runs,Default setting used,1002,2267,44.2
+profile,all qualifying runs,Non-default setting used,1265,2267,55.8
+profile,non-default settings only,Hip-hop / Trap,520,1265,41.11
+profile,non-default settings only,Pop,110,1265,8.7
+profile,non-default settings only,EDM / Electronic,191,1265,15.1
+profile,non-default settings only,Acoustic / Singer-songwriter,106,1265,8.38
+profile,non-default settings only,Rock / Band,166,1265,13.12
+profile,non-default settings only,Lo-fi / Chill,63,1265,4.98
+profile,non-default settings only,Classical / Archival,109,1265,8.62
+destination,all qualifying runs,Default setting used,1006,2267,44.38
+destination,all qualifying runs,Non-default setting used,1261,2267,55.62
+destination,non-default settings only,Release,406,1261,32.2
+destination,non-default settings only,Social streaming,251,1261,19.9
+destination,non-default settings only,Apple Music,150,1261,11.9
+destination,non-default settings only,Loud / club,133,1261,10.55
+destination,non-default settings only,Legacy combined Streaming,321,1261,25.46

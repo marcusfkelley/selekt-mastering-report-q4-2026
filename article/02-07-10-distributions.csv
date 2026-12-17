@@ -1,0 +1,52 @@
+metric,unit,cohort,weighting,measurement_n_or_band,cohort_denominator,p10,p25,median,p75,p90,status
+input_loudness,LUFS,account,contributors,69,69,SUPPRESSED,SUPPRESSED,SUPPRESSED,SUPPRESSED,SUPPRESSED,Insufficient coverage or contributor concentration
+input_loudness,LUFS,all,contributors,1530–1539,1538,-19.49,-15.95,-13.41,-10.61,-8.5,Reported
+input_loudness,LUFS,guest,contributors,1460–1469,1469,-19.44,-15.95,-13.4,-10.51,-8.5,Reported
+input_loudness,LUFS,account,runs,363,363,-22.19,-16.12,-14.13,-11.06,-8.35,Reported
+input_loudness,LUFS,all,runs,2260–2269,2267,-19.63,-15.96,-13.47,-10.44,-8.34,Reported
+input_loudness,LUFS,guest,runs,1900–1909,1904,-19.45,-15.85,-13.28,-10.36,-8.34,Reported
+output_loudness,LUFS,account,runs,363,363,-16,-14.78,-14,-14,-13.49,Reported
+output_loudness,LUFS,all,runs,2260–2269,2267,-16,-14.44,-14,-14,-13,Reported
+output_loudness,LUFS,guest,runs,1900–1909,1904,-16,-14.41,-14,-14,-13,Reported
+paired_loudness_change,LU,account,contributors,69,69,SUPPRESSED,SUPPRESSED,SUPPRESSED,SUPPRESSED,SUPPRESSED,Insufficient coverage or contributor concentration
+paired_loudness_change,LU,all,contributors,1530–1539,1538,-5.58,-3.62,-0.71,1.9,5.65,Reported
+paired_loudness_change,LU,guest,contributors,1460–1469,1469,-5.59,-3.63,-0.72,1.85,5.52,Reported
+paired_loudness_change,LU,account,runs,363,363,-5.68,-3.27,-0.1,1.92,7.5,Reported
+paired_loudness_change,LU,all,runs,2260–2269,2267,-5.64,-3.62,-0.67,1.89,6.07,Reported
+paired_loudness_change,LU,guest,runs,1900–1909,1904,-5.62,-3.68,-0.82,1.83,5.74,Reported
+input_true_peak,dBTP,account,runs,360–369,363,-5.5,-2.79,-0.25,0.59,1.49,Reported
+input_true_peak,dBTP,all,runs,2170–2179,2267,-4.68,-1.84,-0.05,0.64,1.57,Reported
+input_true_peak,dBTP,guest,runs,1810–1819,1904,-4.49,-1.64,0,0.66,1.57,Reported
+output_true_peak,dBTP,account,runs,360–369,363,-3.69,-2.25,-1.3,-1,-1,Reported
+output_true_peak,dBTP,all,runs,2170–2179,2267,-3.28,-2.02,-1.19,-1,-1,Reported
+output_true_peak,dBTP,guest,runs,1810–1819,1904,-3.24,-1.95,-1.14,-1,-1,Reported
+input_headroom,dB,account,contributors,60–69,69,SUPPRESSED,SUPPRESSED,SUPPRESSED,SUPPRESSED,SUPPRESSED,Insufficient coverage or contributor concentration
+input_headroom,dB,all,contributors,1509,1538,-1.54,-0.59,0.05,1.87,4.42,Reported
+input_headroom,dB,guest,contributors,1441,1469,-1.52,-0.58,0.05,1.8,4.38,Reported
+input_headroom,dB,account,runs,360–369,363,-1.49,-0.59,0.25,2.79,5.5,Reported
+input_headroom,dB,all,runs,2170–2179,2267,-1.57,-0.64,0.05,1.84,4.68,Reported
+input_headroom,dB,guest,runs,1810–1819,1904,-1.57,-0.66,0,1.64,4.49,Reported
+input_crest_factor,dB,account,runs,360–369,363,9.84,12.2,14.79,16.58,18.96,Reported
+input_crest_factor,dB,all,runs,2173,2267,10,12.08,14.35,16.51,18.68,Reported
+input_crest_factor,dB,guest,runs,1811,1904,10.08,12.05,14.3,16.48,18.53,Reported
+input_rms,dBFS,account,runs,360–369,363,-24.12,-18.41,-15.84,-12.63,-9.61,Reported
+input_rms,dBFS,all,runs,2172,2267,-22.36,-18.02,-15.2,-12.05,-9.52,Reported
+input_rms,dBFS,guest,runs,1810,1904,-22.04,-17.95,-15.05,-11.96,-9.51,Reported
+input_stereo_correlation,correlation,account,runs,350–359,363,0.45,0.74,0.87,0.95,0.98,Reported
+input_stereo_correlation,correlation,all,runs,2104,2267,0.61,0.77,0.88,0.95,0.99,Reported
+input_stereo_correlation,correlation,guest,runs,1750,1904,0.63,0.77,0.88,0.95,0.99,Reported
+input_low_mid_balance,relative dB,account,runs,360–369,363,9.08,11.29,14.87,17.32,19.32,Reported
+input_low_mid_balance,relative dB,all,runs,2174,2267,6.94,10.76,13.69,16.61,18.81,Reported
+input_low_mid_balance,relative dB,guest,runs,1812,1904,6.49,10.64,13.49,16.3,18.7,Reported
+input_high_mid_balance,relative dB,account,runs,360–369,363,-35.81,-21.32,-15.91,-12.72,-9.72,Reported
+input_high_mid_balance,relative dB,all,runs,2174,2267,-25.69,-19.72,-15.8,-13.17,-10.47,Reported
+input_high_mid_balance,relative dB,guest,runs,1812,1904,-24.24,-19.37,-15.79,-13.27,-10.63,Reported
+duration,seconds,account,runs,363,363,109.3,139.17,184.05,228.59,290.1,Reported
+duration,seconds,all,runs,2267,2267,81.08,131.14,178.73,231.25,294.27,Reported
+duration,seconds,guest,runs,1904,1904,76.82,130.12,178.13,232.04,296.03,Reported
+input_sample_peak,dBFS,account,runs,360–369,363,-5.68,-2.84,-0.29,0.04,0.88,Reported
+input_sample_peak,dBFS,all,runs,2172,2267,-4.7,-1.91,-0.13,0.24,1.18,Reported
+input_sample_peak,dBFS,guest,runs,1810,1904,-4.52,-1.79,-0.1,0.25,1.21,Reported
+input_near_clip_frame_share,% of frames,account,runs,360–369,363,0,0,0,0,0.05,Reported
+input_near_clip_frame_share,% of frames,all,runs,2173,2267,0,0,0,0,0.17,Reported
+input_near_clip_frame_share,% of frames,guest,runs,1811,1904,0,0,0,0.01,0.2,Reported

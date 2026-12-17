@@ -1,0 +1,29 @@
+field,definition,unit,present_n_or_band,denominator_qualifying_runs,coverage_percent,note
+bitDepth,WAV bit depth selected when the measurement was sent.,bits,2267,2267,100,Selected setting. It does not establish a download.
+bpm,Estimated tempo of the input audio.,beats per minute,2267,2267,100,Tempo estimates can follow half or double the beat.
+bpmConfidence,Tempo detector confidence score.,0–100 score,2267,2267,100,A detector score without probability calibration.
+camelot,Detected input key expressed on the Camelot harmonic-mixing wheel.,Camelot code,109,2267,4.81,"Reported for a small, detection-filtered subset. A is minor, B is major."
+captureMethod,Version of the PCM summary used to capture input dynamics and stereo measures.,method,2173,2267,95.85,Missing means the method tag was not saved.
+channels,Number of channels in the decoded input audio.,channels,2267,2267,100,Other channel counts remain in an explicit Other recorded value category.
+destination,Loudness target applied to the first recorded mastering result for the file load.,selected setting,2267,2267,100,Intended use only. Release is a grouped target. The legacy combined option spans multiple services.
+durationSeconds,Length of the decoded input recording.,seconds,2267,2267,100,Short uploads and long recordings can both contribute.
+gainDb,Gain used in the browser mastering engine’s loudness stage.,dB,2267,2267,100,Engine gain is different from paired LUFS change.
+inputCrestDb,Distance between the highest digital sample and the average RMS level.,dB,2173,2267,95.85,Higher crest factor indicates more peak-to-average contrast.
+inputHighMidBalanceDb,"Average level at 4, 8 and 12 kHz minus the average at 500 Hz, 1 kHz and 2 kHz.",relative dB,2174,2267,95.9,Relative band-centre summaries from an FFT of a mono downmix.
+inputLevelSpreadDb,Difference between the 90th and 10th percentiles of nonsilent short-window input levels.,dB,2173,2267,95.85,Uses approximately 400 ms windows above −60 dBFS.
+inputLowMidBalanceDb,"Average level at 60, 120 and 250 Hz minus the average at 500 Hz, 1 kHz and 2 kHz.",relative dB,2174,2267,95.9,Relative band-centre summaries from an FFT of a mono downmix.
+inputNearClipPercent,Share of input frames with any channel at 99% of digital full scale or higher.,% of frames,2173,2267,95.85,A digital level measure. It does not establish audible clipping. Zero is its own bin.
+inputRmsDbfs,"Root-mean-square input level, a measure of average signal level over the recording.",dBFS,2172,2267,95.81,The PCM method averages power across the input channels.
+inputSamplePeakDbfs,Highest absolute decoded digital sample level.,dBFS,2172,2267,95.81,Sample peak differs from an interpolated true peak.
+inputStereoCorrelation,How similarly the left and right signals move over the recording.,correlation from −1 to +1,2104,2267,92.81,Stereo inputs only. High correlation indicates similar channels.
+inputStereoSideToMidDb,Power in the stereo difference signal relative to power in the common signal.,relative dB,2104,2267,92.81,Stereo inputs only. Higher values indicate more side energy.
+key,Detected tonic for the input audio.,note,109,2267,4.81,Shown for detector-accepted runs. Enharmonic spellings share one documented category.
+keyConfidence,Key detector confidence score even when the key label was withheld.,0–100 score,2267,2267,100,A detector score without probability calibration.
+keyMode,Detected major or minor mode.,mode,109,2267,4.81,Only available for a detector-accepted subset.
+lufsIn,Integrated loudness of the decoded source recording.,LUFS,2267,2267,100,"Gated, K-weighted, BS.1770-style loudness. The meter returns −70 for no usable gated signal."
+lufsOut,Integrated loudness after free browser mastering.,LUFS,2267,2267,100,"Same loudness measure as input. This is the browser result, before encoding and any platform normalization."
+peakInDb,Peak level recorded by the mastering engine before processing.,dB; dBTP for tagged method,2260–2269,2267,WITHHELD,One-way distribution includes older untyped measurements. Article true peak uses only the explicit four-phase method.
+peakMethod,Version of the mastering engine’s peak measurement.,method,2174,2267,95.9,Older rows without a method tag remain separate for peak claims.
+peakOutDb,Peak level recorded by the mastering engine after processing.,dB; dBTP for tagged method,2260–2269,2267,WITHHELD,One-way distribution includes older untyped measurements. Article true peak uses only the explicit four-phase method.
+profile,Mastering processing style applied to the first recorded result for the file load.,selected setting,2267,2267,100,"Style used, with possible carryover or handoff preselection. Genre is unverified."
+sampleRate,Sample rate of the decoded browser audio used for mastering.,Hz,2267,2267,100,A decoded rate. It may differ from the original file rate.
