@@ -1,0 +1,101 @@
+gainDb,peakOutDb,n_band,denominator_all_qualifying_runs,status
+< -12,< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-6, -3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-1.5, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-1, -0.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,"[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -12,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)","[-6, -3)",10–19,2267,Count band
+"[-12, -6)","[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)","[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)","[-1.5, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)","[-1, -0.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)","[-6, -3)",60–69,2267,Count band
+"[-6, -3)","[-3, -2)",20–29,2267,Count band
+"[-6, -3)","[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)","[-1.5, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)","[-1, -0.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)","[-6, -3)",110–119,2267,Count band
+"[-3, 0)","[-3, -2)",130–139,2267,Count band
+"[-3, 0)","[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)","[-1.5, -1)",120–129,2267,Count band
+"[-3, 0)","[-1, -0.5)",150–159,2267,Count band
+"[-3, 0)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 3)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 3)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 3)","[-6, -3)",60–69,2267,Count band
+"[0, 3)","[-3, -2)",120–129,2267,Count band
+"[0, 3)","[-2, -1.5)",80–89,2267,Count band
+"[0, 3)","[-1.5, -1)",270–279,2267,Count band
+"[0, 3)","[-1, -0.5)",320–329,2267,Count band
+"[0, 3)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 3)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 3)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)","[-6, -3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)","[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)","[-2, -1.5)",20–29,2267,Count band
+"[3, 6)","[-1.5, -1)",100–109,2267,Count band
+"[3, 6)","[-1, -0.5)",190–199,2267,Count band
+"[3, 6)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)","[-6, -3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)","[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)","[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)","[-1.5, -1)",30–39,2267,Count band
+"[6, 9)","[-1, -0.5)",100–109,2267,Count band
+"[6, 9)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)","[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)","[-6, -3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)","[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)","[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)","[-1.5, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)","[-1, -0.5)",50–59,2267,Count band
+"[9, 12)","[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,"[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,"[-6, -3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,"[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,"[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,"[-1.5, -1)",30–39,2267,Count band
+≥ 12,"[-1, -0.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,"[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 12,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< -12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-12, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-6, -3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-3, -2)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-2, -1.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-1.5, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-1, -0.5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-0.5, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
