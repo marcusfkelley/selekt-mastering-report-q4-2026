@@ -1,0 +1,37 @@
+inputLevelSpreadDb,keyMode,n_band,denominator_all_qualifying_runs,status
+< 3,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 3,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 3,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 3,Missing or inapplicable,100–109,2267,Count band
+"[3, 6)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",Missing or inapplicable,450–459,2267,Count band
+"[6, 9)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",Missing or inapplicable,590–599,2267,Count band
+"[9, 12)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",Minor,10–19,2267,Count band
+"[9, 12)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",Missing or inapplicable,400–409,2267,Count band
+"[12, 18)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[12, 18)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[12, 18)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[12, 18)",Missing or inapplicable,360–369,2267,Count band
+"[18, 24)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[18, 24)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[18, 24)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[18, 24)",Missing or inapplicable,110–119,2267,Count band
+"[24, 36)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,80–89,2267,Count band

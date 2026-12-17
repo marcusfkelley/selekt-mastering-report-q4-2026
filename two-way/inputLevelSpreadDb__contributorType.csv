@@ -1,0 +1,37 @@
+inputLevelSpreadDb,contributorType,n_band,denominator_all_qualifying_runs,status
+< 3,Account,10–19,2267,Count band
+< 3,Guest,90–99,2267,Count band
+< 3,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 3,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",Account,70–79,2267,Count band
+"[3, 6)",Guest,390–399,2267,Count band
+"[3, 6)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[3, 6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",Account,100–109,2267,Count band
+"[6, 9)",Guest,510–519,2267,Count band
+"[6, 9)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[6, 9)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",Account,70–79,2267,Count band
+"[9, 12)",Guest,340–349,2267,Count band
+"[9, 12)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[9, 12)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[12, 18)",Account,60–69,2267,Count band
+"[12, 18)",Guest,310–319,2267,Count band
+"[12, 18)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[12, 18)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[18, 24)",Account,10–19,2267,Count band
+"[18, 24)",Guest,100–109,2267,Count band
+"[18, 24)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[18, 24)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[24, 36)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 36,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
