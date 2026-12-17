@@ -1,0 +1,25 @@
+destination,peakMethod,n_band,denominator_all_qualifying_runs,status
+Match style (default),Four-phase BS.1770-5 true peak,980–989,2267,Count band
+Match style (default),Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),Missing or inapplicable,10–19,2267,Count band
+Release,Four-phase BS.1770-5 true peak,400–409,2267,Count band
+Release,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Four-phase BS.1770-5 true peak,250–259,2267,Count band
+Social streaming,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,Four-phase BS.1770-5 true peak,260–269,2267,Count band
+Legacy combined Streaming,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,Missing or inapplicable,50–59,2267,Count band
+Other recorded value,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

@@ -1,0 +1,31 @@
+durationSeconds,peakMethod,n_band,denominator_all_qualifying_runs,status
+< 30,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 30,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 30,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[30, 60)",Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[30, 60)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[30, 60)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 120)",Four-phase BS.1770-5 true peak,300–309,2267,Count band
+"[60, 120)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 120)",Missing or inapplicable,10–19,2267,Count band
+"[120, 180)",Four-phase BS.1770-5 true peak,680–689,2267,Count band
+"[120, 180)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[120, 180)",Missing or inapplicable,10–19,2267,Count band
+"[180, 240)",Four-phase BS.1770-5 true peak,600–609,2267,Count band
+"[180, 240)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[180, 240)",Missing or inapplicable,30–39,2267,Count band
+"[240, 300)",Four-phase BS.1770-5 true peak,250–259,2267,Count band
+"[240, 300)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[240, 300)",Missing or inapplicable,10–19,2267,Count band
+"[300, 480)",Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[300, 480)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[300, 480)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[480, 600)",Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[480, 600)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[480, 600)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 600,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 600,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 600,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

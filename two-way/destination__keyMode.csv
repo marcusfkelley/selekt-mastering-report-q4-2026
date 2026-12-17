@@ -1,0 +1,33 @@
+destination,keyMode,n_band,denominator_all_qualifying_runs,status
+Match style (default),Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),Missing or inapplicable,950–959,2267,Count band
+Release,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,Missing or inapplicable,380–389,2267,Count band
+Social streaming,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Missing or inapplicable,240–249,2267,Count band
+Apple Music,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Missing or inapplicable,120–129,2267,Count band
+Legacy combined Streaming,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,Missing or inapplicable,300–309,2267,Count band
+Other recorded value,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
