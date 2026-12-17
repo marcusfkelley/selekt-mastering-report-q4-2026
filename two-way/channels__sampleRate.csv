@@ -1,0 +1,33 @@
+channels,sampleRate,n_band,denominator_all_qualifying_runs,status
+Mono input,"44,100 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"48,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"44,100 Hz",510–519,2267,Count band
+Stereo input,"48,000 Hz",1640–1649,2267,Count band
+Stereo input,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"96,000 Hz",10–19,2267,Count band
+Stereo input,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"192,000 Hz",10–19,2267,Count band
+Stereo input,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"44,100 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"48,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"44,100 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"48,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

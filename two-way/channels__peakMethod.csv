@@ -1,0 +1,13 @@
+channels,peakMethod,n_band,denominator_all_qualifying_runs,status
+Mono input,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,Four-phase BS.1770-5 true peak,2100–2109,2267,Count band
+Stereo input,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,Missing or inapplicable,90–99,2267,Count band
+Other recorded value,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Four-phase BS.1770-5 true peak,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

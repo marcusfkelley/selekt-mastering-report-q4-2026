@@ -1,0 +1,81 @@
+destination,inputStereoCorrelation,n_band,denominator_all_qualifying_runs,status
+Match style (default),< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),"[0.3, 0.6)",50–59,2267,Count band
+Match style (default),"[0.6, 0.8)",200–209,2267,Count band
+Match style (default),"[0.8, 0.9)",230–239,2267,Count band
+Match style (default),"[0.9, 0.95)",160–169,2267,Count band
+Match style (default),"[0.95, 0.98)",100–109,2267,Count band
+Match style (default),"[0.98, 0.995)",70–79,2267,Count band
+Match style (default),≥ 0.995,80–89,2267,Count band
+Match style (default),Missing or inapplicable,50–59,2267,Count band
+Release,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,"[0.3, 0.6)",30–39,2267,Count band
+Release,"[0.6, 0.8)",100–109,2267,Count band
+Release,"[0.8, 0.9)",90–99,2267,Count band
+Release,"[0.9, 0.95)",50–59,2267,Count band
+Release,"[0.95, 0.98)",50–59,2267,Count band
+Release,"[0.98, 0.995)",20–29,2267,Count band
+Release,≥ 0.995,10–19,2267,Count band
+Release,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,"[0.3, 0.6)",10–19,2267,Count band
+Social streaming,"[0.6, 0.8)",50–59,2267,Count band
+Social streaming,"[0.8, 0.9)",60–69,2267,Count band
+Social streaming,"[0.9, 0.95)",40–49,2267,Count band
+Social streaming,"[0.95, 0.98)",20–29,2267,Count band
+Social streaming,"[0.98, 0.995)",10–19,2267,Count band
+Social streaming,≥ 0.995,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,"[0.3, 0.6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,"[0.6, 0.8)",30–39,2267,Count band
+Apple Music,"[0.8, 0.9)",20–29,2267,Count band
+Apple Music,"[0.9, 0.95)",30–39,2267,Count band
+Apple Music,"[0.95, 0.98)",10–19,2267,Count band
+Apple Music,"[0.98, 0.995)",10–19,2267,Count band
+Apple Music,≥ 0.995,10–19,2267,Count band
+Apple Music,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,"[0.3, 0.6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,"[0.6, 0.8)",20–29,2267,Count band
+Loud / club,"[0.8, 0.9)",20–29,2267,Count band
+Loud / club,"[0.9, 0.95)",20–29,2267,Count band
+Loud / club,"[0.95, 0.98)",10–19,2267,Count band
+Loud / club,"[0.98, 0.995)",10–19,2267,Count band
+Loud / club,≥ 0.995,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Missing or inapplicable,10–19,2267,Count band
+Legacy combined Streaming,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,"[0.3, 0.6)",30–39,2267,Count band
+Legacy combined Streaming,"[0.6, 0.8)",30–39,2267,Count band
+Legacy combined Streaming,"[0.8, 0.9)",60–69,2267,Count band
+Legacy combined Streaming,"[0.9, 0.95)",40–49,2267,Count band
+Legacy combined Streaming,"[0.95, 0.98)",20–29,2267,Count band
+Legacy combined Streaming,"[0.98, 0.995)",30–39,2267,Count band
+Legacy combined Streaming,≥ 0.995,10–19,2267,Count band
+Legacy combined Streaming,Missing or inapplicable,60–69,2267,Count band
+Other recorded value,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.3, 0.6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.6, 0.8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.8, 0.9)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.9, 0.95)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.95, 0.98)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.98, 0.995)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 0.995,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< 0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.3, 0.6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.6, 0.8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.8, 0.9)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.9, 0.95)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.95, 0.98)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.98, 0.995)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 0.995,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

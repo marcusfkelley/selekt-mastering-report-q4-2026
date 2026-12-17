@@ -1,0 +1,73 @@
+destination,inputNearClipPercent,n_band,denominator_all_qualifying_runs,status
+Match style (default),0,510–519,2267,Count band
+Match style (default),"[0.00001, 0.001)",170–179,2267,Count band
+Match style (default),"[0.001, 0.01)",70–79,2267,Count band
+Match style (default),"[0.01, 0.1)",80–89,2267,Count band
+Match style (default),"[0.1, 1)",90–99,2267,Count band
+Match style (default),"[1, 5)",30–39,2267,Count band
+Match style (default),"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Match style (default),Missing or inapplicable,20–29,2267,Count band
+Release,0,210–219,2267,Count band
+Release,"[0.00001, 0.001)",60–69,2267,Count band
+Release,"[0.001, 0.01)",50–59,2267,Count band
+Release,"[0.01, 0.1)",40–49,2267,Count band
+Release,"[0.1, 1)",20–29,2267,Count band
+Release,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Release,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,0,150–159,2267,Count band
+Social streaming,"[0.00001, 0.001)",20–29,2267,Count band
+Social streaming,"[0.001, 0.01)",20–29,2267,Count band
+Social streaming,"[0.01, 0.1)",10–19,2267,Count band
+Social streaming,"[0.1, 1)",10–19,2267,Count band
+Social streaming,"[1, 5)",10–19,2267,Count band
+Social streaming,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Social streaming,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,0,60–69,2267,Count band
+Apple Music,"[0.00001, 0.001)",20–29,2267,Count band
+Apple Music,"[0.001, 0.01)",20–29,2267,Count band
+Apple Music,"[0.01, 0.1)",10–19,2267,Count band
+Apple Music,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Apple Music,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,0,60–69,2267,Count band
+Loud / club,"[0.00001, 0.001)",20–29,2267,Count band
+Loud / club,"[0.001, 0.01)",10–19,2267,Count band
+Loud / club,"[0.01, 0.1)",10–19,2267,Count band
+Loud / club,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Loud / club,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,0,130–139,2267,Count band
+Legacy combined Streaming,"[0.00001, 0.001)",50–59,2267,Count band
+Legacy combined Streaming,"[0.001, 0.01)",10–19,2267,Count band
+Legacy combined Streaming,"[0.01, 0.1)",20–29,2267,Count band
+Legacy combined Streaming,"[0.1, 1)",20–29,2267,Count band
+Legacy combined Streaming,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Legacy combined Streaming,Missing or inapplicable,50–59,2267,Count band
+Other recorded value,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

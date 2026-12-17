@@ -1,0 +1,37 @@
+channels,inputNearClipPercent,n_band,denominator_all_qualifying_runs,status
+Mono input,0,40–49,2267,Count band
+Mono input,"[0.00001, 0.001)",10–19,2267,Count band
+Mono input,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Mono input,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,0,1100–1109,2267,Count band
+Stereo input,"[0.00001, 0.001)",350–359,2267,Count band
+Stereo input,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,"[5, 10)",10–19,2267,Count band
+Stereo input,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Stereo input,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
