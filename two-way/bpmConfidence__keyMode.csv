@@ -1,0 +1,29 @@
+bpmConfidence,keyMode,n_band,denominator_all_qualifying_runs,status
+< 50,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Missing or inapplicable,110–119,2267,Count band
+"[50, 60)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Missing or inapplicable,180–189,2267,Count band
+"[60, 70)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Missing or inapplicable,270–279,2267,Count band
+"[70, 80)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Missing or inapplicable,440–449,2267,Count band
+"[80, 90)",Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Missing or inapplicable,650–659,2267,Count band
+≥ 90,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Missing or inapplicable,480–489,2267,Count band
+Missing or inapplicable,Major,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Minor,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

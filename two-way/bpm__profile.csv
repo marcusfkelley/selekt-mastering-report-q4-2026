@@ -1,0 +1,101 @@
+bpm,profile,n_band,denominator_all_qualifying_runs,status
+< 60,General / Streaming (default),SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Hip-hop / Trap,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 60,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 80)",General / Streaming (default),200–209,2267,Count band
+"[60, 80)",Hip-hop / Trap,100–109,2267,Count band
+"[60, 80)",Pop,10–19,2267,Count band
+"[60, 80)",EDM / Electronic,60–69,2267,Count band
+"[60, 80)",Acoustic / Singer-songwriter,10–19,2267,Count band
+"[60, 80)",Rock / Band,40–49,2267,Count band
+"[60, 80)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 80)",Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 80)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 80)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 100)",General / Streaming (default),130–139,2267,Count band
+"[80, 100)",Hip-hop / Trap,90–99,2267,Count band
+"[80, 100)",Pop,20–29,2267,Count band
+"[80, 100)",EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 100)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 100)",Rock / Band,20–29,2267,Count band
+"[80, 100)",Lo-fi / Chill,10–19,2267,Count band
+"[80, 100)",Classical / Archival,10–19,2267,Count band
+"[80, 100)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 100)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[100, 120)",General / Streaming (default),140–149,2267,Count band
+"[100, 120)",Hip-hop / Trap,60–69,2267,Count band
+"[100, 120)",Pop,10–19,2267,Count band
+"[100, 120)",EDM / Electronic,20–29,2267,Count band
+"[100, 120)",Acoustic / Singer-songwriter,10–19,2267,Count band
+"[100, 120)",Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[100, 120)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[100, 120)",Classical / Archival,10–19,2267,Count band
+"[100, 120)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[100, 120)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[120, 140)",General / Streaming (default),140–149,2267,Count band
+"[120, 140)",Hip-hop / Trap,40–49,2267,Count band
+"[120, 140)",Pop,20–29,2267,Count band
+"[120, 140)",EDM / Electronic,40–49,2267,Count band
+"[120, 140)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[120, 140)",Rock / Band,20–29,2267,Count band
+"[120, 140)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[120, 140)",Classical / Archival,10–19,2267,Count band
+"[120, 140)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[120, 140)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[140, 160)",General / Streaming (default),110–119,2267,Count band
+"[140, 160)",Hip-hop / Trap,30–39,2267,Count band
+"[140, 160)",Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[140, 160)",EDM / Electronic,20–29,2267,Count band
+"[140, 160)",Acoustic / Singer-songwriter,10–19,2267,Count band
+"[140, 160)",Rock / Band,20–29,2267,Count band
+"[140, 160)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[140, 160)",Classical / Archival,10–19,2267,Count band
+"[140, 160)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[140, 160)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",General / Streaming (default),40–49,2267,Count band
+"[160, 180)",Hip-hop / Trap,20–29,2267,Count band
+"[160, 180)",Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",EDM / Electronic,10–19,2267,Count band
+"[160, 180)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[160, 180)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[180, 200)",General / Streaming (default),210–219,2267,Count band
+"[180, 200)",Hip-hop / Trap,140–149,2267,Count band
+"[180, 200)",Pop,10–19,2267,Count band
+"[180, 200)",EDM / Electronic,10–19,2267,Count band
+"[180, 200)",Acoustic / Singer-songwriter,30–39,2267,Count band
+"[180, 200)",Rock / Band,20–29,2267,Count band
+"[180, 200)",Lo-fi / Chill,10–19,2267,Count band
+"[180, 200)",Classical / Archival,40–49,2267,Count band
+"[180, 200)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[180, 200)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,General / Streaming (default),SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Hip-hop / Trap,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 200,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,General / Streaming (default),SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Hip-hop / Trap,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
