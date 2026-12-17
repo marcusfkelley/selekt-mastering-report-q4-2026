@@ -1,0 +1,34 @@
+inputStereoSideToMidDb,peakMethod,n_band,denominator_all_qualifying_runs,status
+< -40,Four-phase BS.1770-5 true peak,80–89,2267,Count band
+< -40,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -40,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-40, -30)",Four-phase BS.1770-5 true peak,20–29,2267,Count band
+"[-40, -30)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-40, -30)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-30, -24)",Four-phase BS.1770-5 true peak,50–59,2267,Count band
+"[-30, -24)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-30, -24)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-24, -18)",Four-phase BS.1770-5 true peak,190–199,2267,Count band
+"[-24, -18)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-24, -18)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-18, -12)",Four-phase BS.1770-5 true peak,650–659,2267,Count band
+"[-18, -12)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-18, -12)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -9)",Four-phase BS.1770-5 true peak,520–529,2267,Count band
+"[-12, -9)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -9)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-9, -6)",Four-phase BS.1770-5 true peak,360–369,2267,Count band
+"[-9, -6)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-9, -6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)",Four-phase BS.1770-5 true peak,130–139,2267,Count band
+"[-6, -3)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-6, -3)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)",Four-phase BS.1770-5 true peak,50–59,2267,Count band
+"[-3, 0)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-3, 0)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0,Four-phase BS.1770-5 true peak,10–19,2267,Count band
+≥ 0,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Four-phase BS.1770-5 true peak,70–79,2267,Count band
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,90–99,2267,Count band

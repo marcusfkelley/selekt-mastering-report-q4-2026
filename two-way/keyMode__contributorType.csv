@@ -1,0 +1,17 @@
+keyMode,contributorType,n_band,denominator_all_qualifying_runs,status
+Major,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Major,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Major,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Major,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Minor,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Minor,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Minor,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Minor,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Account,330–339,2267,Count band
+Missing or inapplicable,Guest,1820–1829,2267,Count band
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

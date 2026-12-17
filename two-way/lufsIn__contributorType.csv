@@ -1,0 +1,49 @@
+lufsIn,contributorType,n_band,denominator_all_qualifying_runs,status
+< -30,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -30,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -30,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< -30,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-30, -24)",Account,20–29,2267,Count band
+"[-30, -24)",Guest,50–59,2267,Count band
+"[-30, -24)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-30, -24)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-24, -20)",Account,10–19,2267,Count band
+"[-24, -20)",Guest,90–99,2267,Count band
+"[-24, -20)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-24, -20)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-20, -18)",Account,10–19,2267,Count band
+"[-20, -18)",Guest,80–89,2267,Count band
+"[-20, -18)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-20, -18)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-18, -16)",Account,30–39,2267,Count band
+"[-18, -16)",Guest,200–209,2267,Count band
+"[-18, -16)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-18, -16)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-16, -14)",Account,90–99,2267,Count band
+"[-16, -14)",Guest,350–359,2267,Count band
+"[-16, -14)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-16, -14)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-14, -12)",Account,50–59,2267,Count band
+"[-14, -12)",Guest,360–369,2267,Count band
+"[-14, -12)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-14, -12)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -10)",Account,40–49,2267,Count band
+"[-12, -10)",Guest,300–309,2267,Count band
+"[-12, -10)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-12, -10)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-10, -8)",Account,40–49,2267,Count band
+"[-10, -8)",Guest,260–269,2267,Count band
+"[-10, -8)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-10, -8)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-8, -6)",Account,10–19,2267,Count band
+"[-8, -6)",Guest,110–119,2267,Count band
+"[-8, -6)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[-8, -6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ -6,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ -6,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ -6,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ -6,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
