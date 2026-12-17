@@ -1,0 +1,21 @@
+bitDepth,channels,n_band,denominator_all_qualifying_runs,status
+16-bit,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,Stereo input,2140–2149,2267,Count band
+16-bit,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Stereo input,40–49,2267,Count band
+24-bit,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Stereo input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Stereo input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Stereo input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

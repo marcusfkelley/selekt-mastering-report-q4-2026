@@ -1,0 +1,21 @@
+bitDepth,contributorType,n_band,denominator_all_qualifying_runs,status
+16-bit,Account,320–329,2267,Count band
+16-bit,Guest,1890–1899,2267,Count band
+16-bit,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Account,30–39,2267,Count band
+24-bit,Guest,10–19,2267,Count band
+24-bit,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

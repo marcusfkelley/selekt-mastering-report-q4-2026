@@ -1,0 +1,46 @@
+bitDepth,inputNearClipPercent,n_band,denominator_all_qualifying_runs,status
+16-bit,0,1120–1129,2267,Count band
+16-bit,"[0.00001, 0.001)",350–359,2267,Count band
+16-bit,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[5, 10)",10–19,2267,Count band
+16-bit,≥ 10,10–19,2267,Count band
+16-bit,Missing or inapplicable,90–99,2267,Count band
+24-bit,0,10–19,2267,Count band
+24-bit,"[0.00001, 0.001)",10–19,2267,Count band
+24-bit,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

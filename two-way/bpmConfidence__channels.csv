@@ -1,0 +1,29 @@
+bpmConfidence,channels,n_band,denominator_all_qualifying_runs,status
+< 50,Mono input,10–19,2267,Count band
+< 50,Stereo input,100–109,2267,Count band
+< 50,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Stereo input,170–179,2267,Count band
+"[50, 60)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Mono input,10–19,2267,Count band
+"[60, 70)",Stereo input,290–299,2267,Count band
+"[60, 70)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Stereo input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Mono input,10–19,2267,Count band
+"[80, 90)",Stereo input,670–679,2267,Count band
+"[80, 90)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Stereo input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Mono input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Stereo input,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

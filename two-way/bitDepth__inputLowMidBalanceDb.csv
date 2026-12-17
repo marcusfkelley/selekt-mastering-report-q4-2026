@@ -1,0 +1,51 @@
+bitDepth,inputLowMidBalanceDb,n_band,denominator_all_qualifying_runs,status
+16-bit,< -6,20–29,2267,Count band
+16-bit,"[-6, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[0, 6)",100–109,2267,Count band
+16-bit,"[6, 9)",160–169,2267,Count band
+16-bit,"[9, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[12, 15)",600–609,2267,Count band
+16-bit,"[15, 18)",460–469,2267,Count band
+16-bit,"[18, 24)",280–289,2267,Count band
+16-bit,≥ 24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,Missing or inapplicable,90–99,2267,Count band
+24-bit,< -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[-6, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[0, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[6, 9)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[9, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[12, 15)",10–19,2267,Count band
+24-bit,"[15, 18)",10–19,2267,Count band
+24-bit,"[18, 24)",10–19,2267,Count band
+24-bit,≥ 24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,< -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[-6, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[0, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[6, 9)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[9, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[12, 15)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[15, 18)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[18, 24)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,≥ 24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-6, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[6, 9)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[9, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[12, 15)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[15, 18)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[18, 24)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-6, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[6, 9)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[9, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[12, 15)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[15, 18)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[18, 24)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

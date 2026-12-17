@@ -1,0 +1,36 @@
+bitDepth,bpmConfidence,n_band,denominator_all_qualifying_runs,status
+16-bit,< 50,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[50, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[60, 70)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+16-bit,"[70, 80)",450–459,2267,Count band
+16-bit,"[80, 90)",660–669,2267,Count band
+16-bit,≥ 90,480–489,2267,Count band
+16-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,< 50,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[50, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[60, 70)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+24-bit,"[70, 80)",10–19,2267,Count band
+24-bit,"[80, 90)",10–19,2267,Count band
+24-bit,≥ 90,10–19,2267,Count band
+24-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,< 50,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[50, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[60, 70)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[70, 80)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,"[80, 90)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,≥ 90,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+32-bit,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< 50,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[50, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[60, 70)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[70, 80)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[80, 90)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 90,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< 50,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[50, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[60, 70)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[70, 80)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[80, 90)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 90,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

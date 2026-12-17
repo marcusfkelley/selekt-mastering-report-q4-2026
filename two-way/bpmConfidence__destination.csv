@@ -1,0 +1,57 @@
+bpmConfidence,destination,n_band,denominator_all_qualifying_runs,status
+< 50,Match style (default),70–79,2267,Count band
+< 50,Release,10–19,2267,Count band
+< 50,Social streaming,10–19,2267,Count band
+< 50,Apple Music,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Loud / club,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Legacy combined Streaming,10–19,2267,Count band
+< 50,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 50,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Match style (default),90–99,2267,Count band
+"[50, 60)",Release,20–29,2267,Count band
+"[50, 60)",Social streaming,20–29,2267,Count band
+"[50, 60)",Apple Music,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Loud / club,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Legacy combined Streaming,20–29,2267,Count band
+"[50, 60)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[50, 60)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Match style (default),130–139,2267,Count band
+"[60, 70)",Release,40–49,2267,Count band
+"[60, 70)",Social streaming,40–49,2267,Count band
+"[60, 70)",Apple Music,30–39,2267,Count band
+"[60, 70)",Loud / club,10–19,2267,Count band
+"[60, 70)",Legacy combined Streaming,30–39,2267,Count band
+"[60, 70)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[60, 70)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Match style (default),210–219,2267,Count band
+"[70, 80)",Release,80–89,2267,Count band
+"[70, 80)",Social streaming,50–59,2267,Count band
+"[70, 80)",Apple Music,30–39,2267,Count band
+"[70, 80)",Loud / club,10–19,2267,Count band
+"[70, 80)",Legacy combined Streaming,60–69,2267,Count band
+"[70, 80)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[70, 80)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Match style (default),290–299,2267,Count band
+"[80, 90)",Release,140–149,2267,Count band
+"[80, 90)",Social streaming,70–79,2267,Count band
+"[80, 90)",Apple Music,40–49,2267,Count band
+"[80, 90)",Loud / club,30–39,2267,Count band
+"[80, 90)",Legacy combined Streaming,90–99,2267,Count band
+"[80, 90)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[80, 90)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Match style (default),190–199,2267,Count band
+≥ 90,Release,80–89,2267,Count band
+≥ 90,Social streaming,40–49,2267,Count band
+≥ 90,Apple Music,20–29,2267,Count band
+≥ 90,Loud / club,50–59,2267,Count band
+≥ 90,Legacy combined Streaming,90–99,2267,Count band
+≥ 90,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 90,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Match style (default),SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Release,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Social streaming,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Apple Music,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Loud / club,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Legacy combined Streaming,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
