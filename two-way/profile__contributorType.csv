@@ -1,0 +1,41 @@
+profile,contributorType,n_band,denominator_all_qualifying_runs,status
+General / Streaming (default),Account,130–139,2267,Count band
+General / Streaming (default),Guest,860–869,2267,Count band
+General / Streaming (default),Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+General / Streaming (default),Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Hip-hop / Trap,Account,60–69,2267,Count band
+Hip-hop / Trap,Guest,450–459,2267,Count band
+Hip-hop / Trap,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Hip-hop / Trap,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,Account,10–19,2267,Count band
+Pop,Guest,90–99,2267,Count band
+Pop,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+EDM / Electronic,Account,20–29,2267,Count band
+EDM / Electronic,Guest,160–169,2267,Count band
+EDM / Electronic,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+EDM / Electronic,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,Account,10–19,2267,Count band
+Acoustic / Singer-songwriter,Guest,80–89,2267,Count band
+Acoustic / Singer-songwriter,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Rock / Band,Account,20–29,2267,Count band
+Rock / Band,Guest,140–149,2267,Count band
+Rock / Band,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Rock / Band,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,Account,10–19,2267,Count band
+Lo-fi / Chill,Guest,40–49,2267,Count band
+Lo-fi / Chill,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Classical / Archival,Account,60–69,2267,Count band
+Classical / Archival,Guest,40–49,2267,Count band
+Classical / Archival,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Classical / Archival,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

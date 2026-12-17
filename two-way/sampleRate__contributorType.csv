@@ -1,0 +1,33 @@
+sampleRate,contributorType,n_band,denominator_all_qualifying_runs,status
+"44,100 Hz",Account,100–109,2267,Count band
+"44,100 Hz",Guest,420–429,2267,Count band
+"44,100 Hz",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"44,100 Hz",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"48,000 Hz",Account,250–259,2267,Count band
+"48,000 Hz",Guest,1450–1459,2267,Count band
+"48,000 Hz",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"48,000 Hz",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"88,200 Hz",Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"88,200 Hz",Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"88,200 Hz",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"88,200 Hz",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"96,000 Hz",Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"96,000 Hz",Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"96,000 Hz",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"96,000 Hz",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"176,400 Hz",Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"176,400 Hz",Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"176,400 Hz",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"176,400 Hz",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"192,000 Hz",Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"192,000 Hz",Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"192,000 Hz",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"192,000 Hz",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Account,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Guest,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

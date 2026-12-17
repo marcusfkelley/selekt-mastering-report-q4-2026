@@ -1,0 +1,101 @@
+profile,headroom,n_band,denominator_all_qualifying_runs,status
+General / Streaming (default),< -3,20–29,2267,Count band
+General / Streaming (default),"[-3, -1)",110–119,2267,Count band
+General / Streaming (default),"[-1, 0)",310–319,2267,Count band
+General / Streaming (default),"[0, 0.3)",90–99,2267,Count band
+General / Streaming (default),"[0.3, 1)",80–89,2267,Count band
+General / Streaming (default),"[1, 3)",140–149,2267,Count band
+General / Streaming (default),"[3, 6)",110–119,2267,Count band
+General / Streaming (default),"[6, 12)",30–39,2267,Count band
+General / Streaming (default),≥ 12,10–19,2267,Count band
+General / Streaming (default),Missing or inapplicable,50–59,2267,Count band
+Hip-hop / Trap,< -3,20–29,2267,Count band
+Hip-hop / Trap,"[-3, -1)",100–109,2267,Count band
+Hip-hop / Trap,"[-1, 0)",140–149,2267,Count band
+Hip-hop / Trap,"[0, 0.3)",40–49,2267,Count band
+Hip-hop / Trap,"[0.3, 1)",30–39,2267,Count band
+Hip-hop / Trap,"[1, 3)",60–69,2267,Count band
+Hip-hop / Trap,"[3, 6)",40–49,2267,Count band
+Hip-hop / Trap,"[6, 12)",20–29,2267,Count band
+Hip-hop / Trap,≥ 12,10–19,2267,Count band
+Hip-hop / Trap,Missing or inapplicable,20–29,2267,Count band
+Pop,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,"[-3, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,"[-1, 0)",30–39,2267,Count band
+Pop,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,"[0.3, 1)",10–19,2267,Count band
+Pop,"[1, 3)",10–19,2267,Count band
+Pop,"[3, 6)",10–19,2267,Count band
+Pop,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Pop,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+EDM / Electronic,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+EDM / Electronic,"[-3, -1)",20–29,2267,Count band
+EDM / Electronic,"[-1, 0)",50–59,2267,Count band
+EDM / Electronic,"[0, 0.3)",20–29,2267,Count band
+EDM / Electronic,"[0.3, 1)",10–19,2267,Count band
+EDM / Electronic,"[1, 3)",20–29,2267,Count band
+EDM / Electronic,"[3, 6)",20–29,2267,Count band
+EDM / Electronic,"[6, 12)",10–19,2267,Count band
+EDM / Electronic,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+EDM / Electronic,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,"[-3, -1)",10–19,2267,Count band
+Acoustic / Singer-songwriter,"[-1, 0)",20–29,2267,Count band
+Acoustic / Singer-songwriter,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,"[0.3, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,"[1, 3)",10–19,2267,Count band
+Acoustic / Singer-songwriter,"[3, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Acoustic / Singer-songwriter,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Rock / Band,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Rock / Band,"[-3, -1)",10–19,2267,Count band
+Rock / Band,"[-1, 0)",50–59,2267,Count band
+Rock / Band,"[0, 0.3)",10–19,2267,Count band
+Rock / Band,"[0.3, 1)",10–19,2267,Count band
+Rock / Band,"[1, 3)",10–19,2267,Count band
+Rock / Band,"[3, 6)",20–29,2267,Count band
+Rock / Band,"[6, 12)",10–19,2267,Count band
+Rock / Band,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Rock / Band,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,"[-3, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,"[-1, 0)",10–19,2267,Count band
+Lo-fi / Chill,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,"[0.3, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,"[1, 3)",10–19,2267,Count band
+Lo-fi / Chill,"[3, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Lo-fi / Chill,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Classical / Archival,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Classical / Archival,"[-3, -1)",10–19,2267,Count band
+Classical / Archival,"[-1, 0)",10–19,2267,Count band
+Classical / Archival,"[0, 0.3)",10–19,2267,Count band
+Classical / Archival,"[0.3, 1)",10–19,2267,Count band
+Classical / Archival,"[1, 3)",20–29,2267,Count band
+Classical / Archival,"[3, 6)",10–19,2267,Count band
+Classical / Archival,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Classical / Archival,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Classical / Archival,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-3, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-1, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.3, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[1, 3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[3, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-3, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-1, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.3, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[1, 3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[3, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

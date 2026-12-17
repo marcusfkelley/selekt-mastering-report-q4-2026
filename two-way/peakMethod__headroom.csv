@@ -1,0 +1,31 @@
+peakMethod,headroom,n_band,denominator_all_qualifying_runs,status
+Four-phase BS.1770-5 true peak,< -3,60–69,2267,Count band
+Four-phase BS.1770-5 true peak,"[-3, -1)",300–309,2267,Count band
+Four-phase BS.1770-5 true peak,"[-1, 0)",660–669,2267,Count band
+Four-phase BS.1770-5 true peak,"[0, 0.3)",210–219,2267,Count band
+Four-phase BS.1770-5 true peak,"[0.3, 1)",200–209,2267,Count band
+Four-phase BS.1770-5 true peak,"[1, 3)",310–319,2267,Count band
+Four-phase BS.1770-5 true peak,"[3, 6)",260–269,2267,Count band
+Four-phase BS.1770-5 true peak,"[6, 12)",100–109,2267,Count band
+Four-phase BS.1770-5 true peak,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Four-phase BS.1770-5 true peak,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-3, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-1, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.3, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[1, 3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[3, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< -3,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-3, -1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-1, 0)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0, 0.3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.3, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[1, 3)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[3, 6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[6, 12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 12,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
