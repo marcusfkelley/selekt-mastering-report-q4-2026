@@ -1,0 +1,101 @@
+inputStereoCorrelation,profile,n_band,denominator_all_qualifying_runs,status
+< 0,General / Streaming (default),SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Hip-hop / Trap,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",General / Streaming (default),SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Hip-hop / Trap,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Classical / Archival,10–19,2267,Count band
+"[0, 0.3)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",General / Streaming (default),60–69,2267,Count band
+"[0.3, 0.6)",Hip-hop / Trap,10–19,2267,Count band
+"[0.3, 0.6)",Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",EDM / Electronic,10–19,2267,Count band
+"[0.3, 0.6)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",Rock / Band,10–19,2267,Count band
+"[0.3, 0.6)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",Classical / Archival,20–29,2267,Count band
+"[0.3, 0.6)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)",General / Streaming (default),220–229,2267,Count band
+"[0.6, 0.8)",Hip-hop / Trap,40–49,2267,Count band
+"[0.6, 0.8)",Pop,30–39,2267,Count band
+"[0.6, 0.8)",EDM / Electronic,50–59,2267,Count band
+"[0.6, 0.8)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)",Rock / Band,50–59,2267,Count band
+"[0.6, 0.8)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)",Classical / Archival,20–29,2267,Count band
+"[0.6, 0.8)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)",General / Streaming (default),260–269,2267,Count band
+"[0.8, 0.9)",Hip-hop / Trap,80–89,2267,Count band
+"[0.8, 0.9)",Pop,20–29,2267,Count band
+"[0.8, 0.9)",EDM / Electronic,50–59,2267,Count band
+"[0.8, 0.9)",Acoustic / Singer-songwriter,20–29,2267,Count band
+"[0.8, 0.9)",Rock / Band,30–39,2267,Count band
+"[0.8, 0.9)",Lo-fi / Chill,10–19,2267,Count band
+"[0.8, 0.9)",Classical / Archival,10–19,2267,Count band
+"[0.8, 0.9)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)",General / Streaming (default),150–159,2267,Count band
+"[0.9, 0.95)",Hip-hop / Trap,110–119,2267,Count band
+"[0.9, 0.95)",Pop,20–29,2267,Count band
+"[0.9, 0.95)",EDM / Electronic,20–29,2267,Count band
+"[0.9, 0.95)",Acoustic / Singer-songwriter,20–29,2267,Count band
+"[0.9, 0.95)",Rock / Band,10–19,2267,Count band
+"[0.9, 0.95)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)",Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",General / Streaming (default),80–89,2267,Count band
+"[0.95, 0.98)",Hip-hop / Trap,90–99,2267,Count band
+"[0.95, 0.98)",Pop,10–19,2267,Count band
+"[0.95, 0.98)",EDM / Electronic,10–19,2267,Count band
+"[0.95, 0.98)",Acoustic / Singer-songwriter,10–19,2267,Count band
+"[0.95, 0.98)",Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",General / Streaming (default),50–59,2267,Count band
+"[0.98, 0.995)",Hip-hop / Trap,90–99,2267,Count band
+"[0.98, 0.995)",Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Acoustic / Singer-songwriter,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,General / Streaming (default),50–59,2267,Count band
+≥ 0.995,Hip-hop / Trap,30–39,2267,Count band
+≥ 0.995,Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,EDM / Electronic,10–19,2267,Count band
+≥ 0.995,Acoustic / Singer-songwriter,10–19,2267,Count band
+≥ 0.995,Rock / Band,10–19,2267,Count band
+≥ 0.995,Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,General / Streaming (default),80–89,2267,Count band
+Missing or inapplicable,Hip-hop / Trap,30–39,2267,Count band
+Missing or inapplicable,Pop,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,EDM / Electronic,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Acoustic / Singer-songwriter,10–19,2267,Count band
+Missing or inapplicable,Rock / Band,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Lo-fi / Chill,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Classical / Archival,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

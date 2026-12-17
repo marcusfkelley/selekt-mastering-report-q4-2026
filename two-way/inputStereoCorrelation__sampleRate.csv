@@ -1,0 +1,81 @@
+inputStereoCorrelation,sampleRate,n_band,denominator_all_qualifying_runs,status
+< 0,"44,100 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,"48,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,"96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,"192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+< 0,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)","44,100 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)","48,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0, 0.3)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)","44,100 Hz",40–49,2267,Count band
+"[0.3, 0.6)","48,000 Hz",100–109,2267,Count band
+"[0.3, 0.6)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.3, 0.6)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)","44,100 Hz",90–99,2267,Count band
+"[0.6, 0.8)","48,000 Hz",350–359,2267,Count band
+"[0.6, 0.8)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.6, 0.8)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)","44,100 Hz",130–139,2267,Count band
+"[0.8, 0.9)","48,000 Hz",370–379,2267,Count band
+"[0.8, 0.9)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.8, 0.9)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)","44,100 Hz",80–89,2267,Count band
+"[0.9, 0.95)","48,000 Hz",290–299,2267,Count band
+"[0.9, 0.95)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.9, 0.95)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)","44,100 Hz",50–59,2267,Count band
+"[0.95, 0.98)","48,000 Hz",170–179,2267,Count band
+"[0.95, 0.98)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.95, 0.98)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)","44,100 Hz",40–49,2267,Count band
+"[0.98, 0.995)","48,000 Hz",130–139,2267,Count band
+"[0.98, 0.995)","88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)","96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)","176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)","192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+"[0.98, 0.995)",Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,"44,100 Hz",20–29,2267,Count band
+≥ 0.995,"48,000 Hz",110–119,2267,Count band
+≥ 0.995,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,"96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,"192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+≥ 0.995,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"44,100 Hz",20–29,2267,Count band
+Missing or inapplicable,"48,000 Hz",140–149,2267,Count band
+Missing or inapplicable,"88,200 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"96,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"176,400 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"192,000 Hz",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Other recorded value,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
