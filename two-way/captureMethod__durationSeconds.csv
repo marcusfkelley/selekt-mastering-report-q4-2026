@@ -1,0 +1,41 @@
+captureMethod,durationSeconds,n_band,denominator_all_qualifying_runs,status
+Full-track PCM,< 30,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[30, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[60, 120)",300–309,2267,Count band
+Full-track PCM,"[120, 180)",680–689,2267,Count band
+Full-track PCM,"[180, 240)",600–609,2267,Count band
+Full-track PCM,"[240, 300)",250–259,2267,Count band
+Full-track PCM,"[300, 480)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[480, 600)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,≥ 600,20–29,2267,Count band
+Full-track PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,< 30,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[30, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[60, 120)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[120, 180)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[180, 240)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[240, 300)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[300, 480)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[480, 600)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,≥ 600,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< 30,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[30, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[60, 120)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[120, 180)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[180, 240)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[240, 300)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[300, 480)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[480, 600)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 600,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< 30,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[30, 60)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[60, 120)",10–19,2267,Count band
+Missing or inapplicable,"[120, 180)",10–19,2267,Count band
+Missing or inapplicable,"[180, 240)",30–39,2267,Count band
+Missing or inapplicable,"[240, 300)",10–19,2267,Count band
+Missing or inapplicable,"[300, 480)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[480, 600)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 600,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

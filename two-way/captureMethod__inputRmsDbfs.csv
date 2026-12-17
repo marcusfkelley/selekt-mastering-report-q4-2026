@@ -1,0 +1,41 @@
+captureMethod,inputRmsDbfs,n_band,denominator_all_qualifying_runs,status
+Full-track PCM,< -36,10–19,2267,Count band
+Full-track PCM,"[-36, -30)",40–49,2267,Count band
+Full-track PCM,"[-30, -24)",100–109,2267,Count band
+Full-track PCM,"[-24, -20)",160–169,2267,Count band
+Full-track PCM,"[-20, -16)",600–609,2267,Count band
+Full-track PCM,"[-16, -12)",710–719,2267,Count band
+Full-track PCM,"[-12, -8)",430–439,2267,Count band
+Full-track PCM,"[-8, -4)",90–99,2267,Count band
+Full-track PCM,≥ -4,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,< -36,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-36, -30)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-30, -24)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-20, -16)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-16, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-12, -8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-8, -4)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,≥ -4,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< -36,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-36, -30)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-30, -24)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-20, -16)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-16, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-12, -8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-8, -4)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ -4,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< -36,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-36, -30)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-30, -24)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-20, -16)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-16, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-12, -8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-8, -4)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ -4,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"

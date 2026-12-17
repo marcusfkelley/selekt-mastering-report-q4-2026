@@ -1,0 +1,37 @@
+captureMethod,inputNearClipPercent,n_band,denominator_all_qualifying_runs,status
+Full-track PCM,0,1140–1149,2267,Count band
+Full-track PCM,"[0.00001, 0.001)",360–369,2267,Count band
+Full-track PCM,"[0.001, 0.01)",210–219,2267,Count band
+Full-track PCM,"[0.01, 0.1)",180–189,2267,Count band
+Full-track PCM,"[0.1, 1)",180–189,2267,Count band
+Full-track PCM,"[1, 5)",60–69,2267,Count band
+Full-track PCM,"[5, 10)",10–19,2267,Count band
+Full-track PCM,≥ 10,10–19,2267,Count band
+Full-track PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,0,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.00001, 0.001)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.001, 0.01)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.01, 0.1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[0.1, 1)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[1, 5)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[5, 10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ 10,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,90–99,2267,Count band

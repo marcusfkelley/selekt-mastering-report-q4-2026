@@ -1,0 +1,49 @@
+captureMethod,lufsOut,n_band,denominator_all_qualifying_runs,status
+Full-track PCM,< -24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[-20, -18)",10–19,2267,Count band
+Full-track PCM,"[-18, -16)",90–99,2267,Count band
+Full-track PCM,"[-16, -14)",790–799,2267,Count band
+Full-track PCM,"[-14, -13)",1000–1009,2267,Count band
+Full-track PCM,"[-13, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[-12, -10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,"[-10, -8)",20–29,2267,Count band
+Full-track PCM,"[-8, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,≥ -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Full-track PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,< -24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-20, -18)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-18, -16)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-16, -14)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-14, -13)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-13, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-12, -10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-10, -8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,"[-8, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,≥ -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+First 60 seconds PCM,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,< -24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-20, -18)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-18, -16)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-16, -14)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-14, -13)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-13, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-12, -10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-10, -8)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,"[-8, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,≥ -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Other recorded value,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,< -24,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-24, -20)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-20, -18)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-18, -16)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-16, -14)",10–19,2267,Count band
+Missing or inapplicable,"[-14, -13)",60–69,2267,Count band
+Missing or inapplicable,"[-13, -12)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-12, -10)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,"[-10, -8)",10–19,2267,Count band
+Missing or inapplicable,"[-8, -6)",SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,≥ -6,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
+Missing or inapplicable,Missing or inapplicable,SUPPRESSED,2267,"Withheld, zero or fewer than 10, or complementary"
