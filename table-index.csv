@@ -1,0 +1,507 @@
+table,status,path,note
+bitDepth,PASS,one-way/bitDepth.csv,Includes missing and inapplicable records
+bpm,PASS,one-way/bpm.csv,Includes missing and inapplicable records
+bpmConfidence,PASS,one-way/bpmConfidence.csv,Includes missing and inapplicable records
+camelot,PASS,one-way/camelot.csv,Includes missing and inapplicable records
+captureMethod,PASS,one-way/captureMethod.csv,Includes missing and inapplicable records
+channels,PASS,one-way/channels.csv,Includes missing and inapplicable records
+destination,PASS,one-way/destination.csv,Includes missing and inapplicable records
+durationSeconds,PASS,one-way/durationSeconds.csv,Includes missing and inapplicable records
+gainDb,PASS,one-way/gainDb.csv,Includes missing and inapplicable records
+inputCrestDb,PASS,one-way/inputCrestDb.csv,Includes missing and inapplicable records
+inputHighMidBalanceDb,PASS,one-way/inputHighMidBalanceDb.csv,Includes missing and inapplicable records
+inputLevelSpreadDb,PASS,one-way/inputLevelSpreadDb.csv,Includes missing and inapplicable records
+inputLowMidBalanceDb,PASS,one-way/inputLowMidBalanceDb.csv,Includes missing and inapplicable records
+inputNearClipPercent,PASS,one-way/inputNearClipPercent.csv,Includes missing and inapplicable records
+inputRmsDbfs,PASS,one-way/inputRmsDbfs.csv,Includes missing and inapplicable records
+inputSamplePeakDbfs,PASS,one-way/inputSamplePeakDbfs.csv,Includes missing and inapplicable records
+inputStereoCorrelation,PASS,one-way/inputStereoCorrelation.csv,Includes missing and inapplicable records
+inputStereoSideToMidDb,PASS,one-way/inputStereoSideToMidDb.csv,Includes missing and inapplicable records
+key,PASS,one-way/key.csv,Includes missing and inapplicable records
+keyConfidence,PASS,one-way/keyConfidence.csv,Includes missing and inapplicable records
+keyMode,PASS,one-way/keyMode.csv,Includes missing and inapplicable records
+lufsIn,PASS,one-way/lufsIn.csv,Includes missing and inapplicable records
+lufsOut,PASS,one-way/lufsOut.csv,Includes missing and inapplicable records
+peakInDb,PASS,one-way/peakInDb.csv,Includes missing and inapplicable records
+peakMethod,PASS,one-way/peakMethod.csv,Includes missing and inapplicable records
+peakOutDb,PASS,one-way/peakOutDb.csv,Includes missing and inapplicable records
+profile,PASS,one-way/profile.csv,Includes missing and inapplicable records
+sampleRate,PASS,one-way/sampleRate.csv,Includes missing and inapplicable records
+loudnessChange,PASS,one-way/loudnessChange.csv,Includes missing and inapplicable records
+headroom,PASS,one-way/headroom.csv,Includes missing and inapplicable records
+contributorType,PASS,one-way/contributorType.csv,Includes missing and inapplicable records
+bitDepth__bpm,PASS,two-way/bitDepth__bpm.csv,Banded counts with primary and complementary suppression
+bitDepth__bpmConfidence,PASS,two-way/bitDepth__bpmConfidence.csv,Banded counts with primary and complementary suppression
+bitDepth__camelot,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+bitDepth__captureMethod,SKIPPED,,Two instrumentation fields with no independent musical interpretation. One-way coverage is supplied.
+bitDepth__channels,PASS,two-way/bitDepth__channels.csv,Banded counts with primary and complementary suppression
+bitDepth__destination,PASS,two-way/bitDepth__destination.csv,Banded counts with primary and complementary suppression
+bitDepth__durationSeconds,PASS,two-way/bitDepth__durationSeconds.csv,Banded counts with primary and complementary suppression
+bitDepth__gainDb,PASS,two-way/bitDepth__gainDb.csv,Banded counts with primary and complementary suppression
+bitDepth__inputCrestDb,PASS,two-way/bitDepth__inputCrestDb.csv,Banded counts with primary and complementary suppression
+bitDepth__inputHighMidBalanceDb,PASS,two-way/bitDepth__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+bitDepth__inputLevelSpreadDb,PASS,two-way/bitDepth__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+bitDepth__inputLowMidBalanceDb,PASS,two-way/bitDepth__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+bitDepth__inputNearClipPercent,PASS,two-way/bitDepth__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+bitDepth__inputRmsDbfs,PASS,two-way/bitDepth__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+bitDepth__inputSamplePeakDbfs,PASS,two-way/bitDepth__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+bitDepth__inputStereoCorrelation,PASS,two-way/bitDepth__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+bitDepth__inputStereoSideToMidDb,PASS,two-way/bitDepth__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+bitDepth__key,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+bitDepth__keyConfidence,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+bitDepth__keyMode,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+bitDepth__lufsIn,PASS,two-way/bitDepth__lufsIn.csv,Banded counts with primary and complementary suppression
+bitDepth__lufsOut,PASS,two-way/bitDepth__lufsOut.csv,Banded counts with primary and complementary suppression
+bitDepth__peakInDb,PASS,two-way/bitDepth__peakInDb.csv,Banded counts with primary and complementary suppression
+bitDepth__peakMethod,SKIPPED,,Two instrumentation fields with no independent musical interpretation. One-way coverage is supplied.
+bitDepth__peakOutDb,PASS,two-way/bitDepth__peakOutDb.csv,Banded counts with primary and complementary suppression
+bitDepth__profile,PASS,two-way/bitDepth__profile.csv,Banded counts with primary and complementary suppression
+bitDepth__sampleRate,SKIPPED,,Two instrumentation fields with no independent musical interpretation. One-way coverage is supplied.
+bitDepth__loudnessChange,PASS,two-way/bitDepth__loudnessChange.csv,Banded counts with primary and complementary suppression
+bitDepth__headroom,PASS,two-way/bitDepth__headroom.csv,Banded counts with primary and complementary suppression
+bitDepth__contributorType,PASS,two-way/bitDepth__contributorType.csv,Banded counts with primary and complementary suppression
+bpm__bpmConfidence,PASS,two-way/bpm__bpmConfidence.csv,Banded counts with primary and complementary suppression
+bpm__camelot,PASS,two-way/bpm__camelot.csv,Banded counts with primary and complementary suppression
+bpm__captureMethod,PASS,two-way/bpm__captureMethod.csv,Banded counts with primary and complementary suppression
+bpm__channels,PASS,two-way/bpm__channels.csv,Banded counts with primary and complementary suppression
+bpm__destination,PASS,two-way/bpm__destination.csv,Banded counts with primary and complementary suppression
+bpm__durationSeconds,PASS,two-way/bpm__durationSeconds.csv,Banded counts with primary and complementary suppression
+bpm__gainDb,PASS,two-way/bpm__gainDb.csv,Banded counts with primary and complementary suppression
+bpm__inputCrestDb,PASS,two-way/bpm__inputCrestDb.csv,Banded counts with primary and complementary suppression
+bpm__inputHighMidBalanceDb,PASS,two-way/bpm__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+bpm__inputLevelSpreadDb,PASS,two-way/bpm__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+bpm__inputLowMidBalanceDb,PASS,two-way/bpm__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+bpm__inputNearClipPercent,PASS,two-way/bpm__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+bpm__inputRmsDbfs,PASS,two-way/bpm__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+bpm__inputSamplePeakDbfs,PASS,two-way/bpm__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+bpm__inputStereoCorrelation,PASS,two-way/bpm__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+bpm__inputStereoSideToMidDb,PASS,two-way/bpm__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+bpm__key,PASS,two-way/bpm__key.csv,Banded counts with primary and complementary suppression
+bpm__keyConfidence,PASS,two-way/bpm__keyConfidence.csv,Banded counts with primary and complementary suppression
+bpm__keyMode,PASS,two-way/bpm__keyMode.csv,Banded counts with primary and complementary suppression
+bpm__lufsIn,PASS,two-way/bpm__lufsIn.csv,Banded counts with primary and complementary suppression
+bpm__lufsOut,PASS,two-way/bpm__lufsOut.csv,Banded counts with primary and complementary suppression
+bpm__peakInDb,PASS,two-way/bpm__peakInDb.csv,Banded counts with primary and complementary suppression
+bpm__peakMethod,PASS,two-way/bpm__peakMethod.csv,Banded counts with primary and complementary suppression
+bpm__peakOutDb,PASS,two-way/bpm__peakOutDb.csv,Banded counts with primary and complementary suppression
+bpm__profile,PASS,two-way/bpm__profile.csv,Banded counts with primary and complementary suppression
+bpm__sampleRate,PASS,two-way/bpm__sampleRate.csv,Banded counts with primary and complementary suppression
+bpm__loudnessChange,PASS,two-way/bpm__loudnessChange.csv,Banded counts with primary and complementary suppression
+bpm__headroom,PASS,two-way/bpm__headroom.csv,Banded counts with primary and complementary suppression
+bpm__contributorType,PASS,two-way/bpm__contributorType.csv,Banded counts with primary and complementary suppression
+bpmConfidence__camelot,PASS,two-way/bpmConfidence__camelot.csv,Banded counts with primary and complementary suppression
+bpmConfidence__captureMethod,PASS,two-way/bpmConfidence__captureMethod.csv,Banded counts with primary and complementary suppression
+bpmConfidence__channels,PASS,two-way/bpmConfidence__channels.csv,Banded counts with primary and complementary suppression
+bpmConfidence__destination,PASS,two-way/bpmConfidence__destination.csv,Banded counts with primary and complementary suppression
+bpmConfidence__durationSeconds,PASS,two-way/bpmConfidence__durationSeconds.csv,Banded counts with primary and complementary suppression
+bpmConfidence__gainDb,PASS,two-way/bpmConfidence__gainDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputCrestDb,PASS,two-way/bpmConfidence__inputCrestDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputHighMidBalanceDb,PASS,two-way/bpmConfidence__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputLevelSpreadDb,PASS,two-way/bpmConfidence__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputLowMidBalanceDb,PASS,two-way/bpmConfidence__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputNearClipPercent,PASS,two-way/bpmConfidence__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputRmsDbfs,PASS,two-way/bpmConfidence__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputSamplePeakDbfs,PASS,two-way/bpmConfidence__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputStereoCorrelation,PASS,two-way/bpmConfidence__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+bpmConfidence__inputStereoSideToMidDb,PASS,two-way/bpmConfidence__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__key,PASS,two-way/bpmConfidence__key.csv,Banded counts with primary and complementary suppression
+bpmConfidence__keyConfidence,PASS,two-way/bpmConfidence__keyConfidence.csv,Banded counts with primary and complementary suppression
+bpmConfidence__keyMode,PASS,two-way/bpmConfidence__keyMode.csv,Banded counts with primary and complementary suppression
+bpmConfidence__lufsIn,PASS,two-way/bpmConfidence__lufsIn.csv,Banded counts with primary and complementary suppression
+bpmConfidence__lufsOut,PASS,two-way/bpmConfidence__lufsOut.csv,Banded counts with primary and complementary suppression
+bpmConfidence__peakInDb,PASS,two-way/bpmConfidence__peakInDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__peakMethod,PASS,two-way/bpmConfidence__peakMethod.csv,Banded counts with primary and complementary suppression
+bpmConfidence__peakOutDb,PASS,two-way/bpmConfidence__peakOutDb.csv,Banded counts with primary and complementary suppression
+bpmConfidence__profile,PASS,two-way/bpmConfidence__profile.csv,Banded counts with primary and complementary suppression
+bpmConfidence__sampleRate,PASS,two-way/bpmConfidence__sampleRate.csv,Banded counts with primary and complementary suppression
+bpmConfidence__loudnessChange,PASS,two-way/bpmConfidence__loudnessChange.csv,Banded counts with primary and complementary suppression
+bpmConfidence__headroom,PASS,two-way/bpmConfidence__headroom.csv,Banded counts with primary and complementary suppression
+bpmConfidence__contributorType,PASS,two-way/bpmConfidence__contributorType.csv,Banded counts with primary and complementary suppression
+camelot__captureMethod,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+camelot__channels,PASS,two-way/camelot__channels.csv,Banded counts with primary and complementary suppression
+camelot__destination,PASS,two-way/camelot__destination.csv,Banded counts with primary and complementary suppression
+camelot__durationSeconds,PASS,two-way/camelot__durationSeconds.csv,Banded counts with primary and complementary suppression
+camelot__gainDb,PASS,two-way/camelot__gainDb.csv,Banded counts with primary and complementary suppression
+camelot__inputCrestDb,PASS,two-way/camelot__inputCrestDb.csv,Banded counts with primary and complementary suppression
+camelot__inputHighMidBalanceDb,PASS,two-way/camelot__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+camelot__inputLevelSpreadDb,PASS,two-way/camelot__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+camelot__inputLowMidBalanceDb,PASS,two-way/camelot__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+camelot__inputNearClipPercent,PASS,two-way/camelot__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+camelot__inputRmsDbfs,PASS,two-way/camelot__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+camelot__inputSamplePeakDbfs,PASS,two-way/camelot__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+camelot__inputStereoCorrelation,PASS,two-way/camelot__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+camelot__inputStereoSideToMidDb,PASS,two-way/camelot__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+camelot__key,SKIPPED,,The Camelot code re-encodes the same key and mode.
+camelot__keyConfidence,PASS,two-way/camelot__keyConfidence.csv,Banded counts with primary and complementary suppression
+camelot__keyMode,SKIPPED,,The Camelot code re-encodes the same key and mode.
+camelot__lufsIn,PASS,two-way/camelot__lufsIn.csv,Banded counts with primary and complementary suppression
+camelot__lufsOut,PASS,two-way/camelot__lufsOut.csv,Banded counts with primary and complementary suppression
+camelot__peakInDb,PASS,two-way/camelot__peakInDb.csv,Banded counts with primary and complementary suppression
+camelot__peakMethod,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+camelot__peakOutDb,PASS,two-way/camelot__peakOutDb.csv,Banded counts with primary and complementary suppression
+camelot__profile,PASS,two-way/camelot__profile.csv,Banded counts with primary and complementary suppression
+camelot__sampleRate,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+camelot__loudnessChange,PASS,two-way/camelot__loudnessChange.csv,Banded counts with primary and complementary suppression
+camelot__headroom,PASS,two-way/camelot__headroom.csv,Banded counts with primary and complementary suppression
+camelot__contributorType,PASS,two-way/camelot__contributorType.csv,Banded counts with primary and complementary suppression
+captureMethod__channels,PASS,two-way/captureMethod__channels.csv,Banded counts with primary and complementary suppression
+captureMethod__destination,PASS,two-way/captureMethod__destination.csv,Banded counts with primary and complementary suppression
+captureMethod__durationSeconds,PASS,two-way/captureMethod__durationSeconds.csv,Banded counts with primary and complementary suppression
+captureMethod__gainDb,PASS,two-way/captureMethod__gainDb.csv,Banded counts with primary and complementary suppression
+captureMethod__inputCrestDb,PASS,two-way/captureMethod__inputCrestDb.csv,Banded counts with primary and complementary suppression
+captureMethod__inputHighMidBalanceDb,PASS,two-way/captureMethod__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+captureMethod__inputLevelSpreadDb,PASS,two-way/captureMethod__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+captureMethod__inputLowMidBalanceDb,PASS,two-way/captureMethod__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+captureMethod__inputNearClipPercent,PASS,two-way/captureMethod__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+captureMethod__inputRmsDbfs,PASS,two-way/captureMethod__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+captureMethod__inputSamplePeakDbfs,PASS,two-way/captureMethod__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+captureMethod__inputStereoCorrelation,PASS,two-way/captureMethod__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+captureMethod__inputStereoSideToMidDb,PASS,two-way/captureMethod__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+captureMethod__key,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+captureMethod__keyConfidence,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+captureMethod__keyMode,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+captureMethod__lufsIn,PASS,two-way/captureMethod__lufsIn.csv,Banded counts with primary and complementary suppression
+captureMethod__lufsOut,PASS,two-way/captureMethod__lufsOut.csv,Banded counts with primary and complementary suppression
+captureMethod__peakInDb,PASS,two-way/captureMethod__peakInDb.csv,Banded counts with primary and complementary suppression
+captureMethod__peakMethod,SKIPPED,,Instrumentation changes are compared in the measurement quality checks.
+captureMethod__peakOutDb,PASS,two-way/captureMethod__peakOutDb.csv,Banded counts with primary and complementary suppression
+captureMethod__profile,PASS,two-way/captureMethod__profile.csv,Banded counts with primary and complementary suppression
+captureMethod__sampleRate,SKIPPED,,Two instrumentation fields with no independent musical interpretation. One-way coverage is supplied.
+captureMethod__loudnessChange,PASS,two-way/captureMethod__loudnessChange.csv,Banded counts with primary and complementary suppression
+captureMethod__headroom,PASS,two-way/captureMethod__headroom.csv,Banded counts with primary and complementary suppression
+captureMethod__contributorType,FLAGGED,two-way/captureMethod__contributorType.csv,All cells withheld for privacy
+channels__destination,PASS,two-way/channels__destination.csv,Banded counts with primary and complementary suppression
+channels__durationSeconds,PASS,two-way/channels__durationSeconds.csv,Banded counts with primary and complementary suppression
+channels__gainDb,PASS,two-way/channels__gainDb.csv,Banded counts with primary and complementary suppression
+channels__inputCrestDb,PASS,two-way/channels__inputCrestDb.csv,Banded counts with primary and complementary suppression
+channels__inputHighMidBalanceDb,PASS,two-way/channels__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+channels__inputLevelSpreadDb,PASS,two-way/channels__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+channels__inputLowMidBalanceDb,PASS,two-way/channels__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+channels__inputNearClipPercent,PASS,two-way/channels__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+channels__inputRmsDbfs,PASS,two-way/channels__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+channels__inputSamplePeakDbfs,PASS,two-way/channels__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+channels__inputStereoCorrelation,SKIPPED,,The stereo metric is defined only for stereo input. Both one-way tables give the useful denominators.
+channels__inputStereoSideToMidDb,SKIPPED,,The stereo metric is defined only for stereo input. Both one-way tables give the useful denominators.
+channels__key,PASS,two-way/channels__key.csv,Banded counts with primary and complementary suppression
+channels__keyConfidence,PASS,two-way/channels__keyConfidence.csv,Banded counts with primary and complementary suppression
+channels__keyMode,PASS,two-way/channels__keyMode.csv,Banded counts with primary and complementary suppression
+channels__lufsIn,PASS,two-way/channels__lufsIn.csv,Banded counts with primary and complementary suppression
+channels__lufsOut,PASS,two-way/channels__lufsOut.csv,Banded counts with primary and complementary suppression
+channels__peakInDb,PASS,two-way/channels__peakInDb.csv,Banded counts with primary and complementary suppression
+channels__peakMethod,PASS,two-way/channels__peakMethod.csv,Banded counts with primary and complementary suppression
+channels__peakOutDb,PASS,two-way/channels__peakOutDb.csv,Banded counts with primary and complementary suppression
+channels__profile,PASS,two-way/channels__profile.csv,Banded counts with primary and complementary suppression
+channels__sampleRate,PASS,two-way/channels__sampleRate.csv,Banded counts with primary and complementary suppression
+channels__loudnessChange,PASS,two-way/channels__loudnessChange.csv,Banded counts with primary and complementary suppression
+channels__headroom,PASS,two-way/channels__headroom.csv,Banded counts with primary and complementary suppression
+channels__contributorType,FLAGGED,two-way/channels__contributorType.csv,All cells withheld for privacy
+destination__durationSeconds,PASS,two-way/destination__durationSeconds.csv,Banded counts with primary and complementary suppression
+destination__gainDb,PASS,two-way/destination__gainDb.csv,Banded counts with primary and complementary suppression
+destination__inputCrestDb,PASS,two-way/destination__inputCrestDb.csv,Banded counts with primary and complementary suppression
+destination__inputHighMidBalanceDb,PASS,two-way/destination__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+destination__inputLevelSpreadDb,PASS,two-way/destination__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+destination__inputLowMidBalanceDb,PASS,two-way/destination__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+destination__inputNearClipPercent,PASS,two-way/destination__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+destination__inputRmsDbfs,PASS,two-way/destination__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+destination__inputSamplePeakDbfs,PASS,two-way/destination__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+destination__inputStereoCorrelation,PASS,two-way/destination__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+destination__inputStereoSideToMidDb,PASS,two-way/destination__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+destination__key,PASS,two-way/destination__key.csv,Banded counts with primary and complementary suppression
+destination__keyConfidence,PASS,two-way/destination__keyConfidence.csv,Banded counts with primary and complementary suppression
+destination__keyMode,PASS,two-way/destination__keyMode.csv,Banded counts with primary and complementary suppression
+destination__lufsIn,PASS,two-way/destination__lufsIn.csv,Banded counts with primary and complementary suppression
+destination__lufsOut,PASS,two-way/destination__lufsOut.csv,Banded counts with primary and complementary suppression
+destination__peakInDb,PASS,two-way/destination__peakInDb.csv,Banded counts with primary and complementary suppression
+destination__peakMethod,PASS,two-way/destination__peakMethod.csv,Banded counts with primary and complementary suppression
+destination__peakOutDb,PASS,two-way/destination__peakOutDb.csv,Banded counts with primary and complementary suppression
+destination__profile,PASS,two-way/destination__profile.csv,Banded counts with primary and complementary suppression
+destination__sampleRate,PASS,two-way/destination__sampleRate.csv,Banded counts with primary and complementary suppression
+destination__loudnessChange,PASS,two-way/destination__loudnessChange.csv,Banded counts with primary and complementary suppression
+destination__headroom,PASS,two-way/destination__headroom.csv,Banded counts with primary and complementary suppression
+destination__contributorType,PASS,two-way/destination__contributorType.csv,Banded counts with primary and complementary suppression
+durationSeconds__gainDb,PASS,two-way/durationSeconds__gainDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputCrestDb,PASS,two-way/durationSeconds__inputCrestDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputHighMidBalanceDb,PASS,two-way/durationSeconds__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputLevelSpreadDb,PASS,two-way/durationSeconds__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputLowMidBalanceDb,PASS,two-way/durationSeconds__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputNearClipPercent,PASS,two-way/durationSeconds__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputRmsDbfs,PASS,two-way/durationSeconds__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputSamplePeakDbfs,PASS,two-way/durationSeconds__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputStereoCorrelation,PASS,two-way/durationSeconds__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+durationSeconds__inputStereoSideToMidDb,PASS,two-way/durationSeconds__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__key,PASS,two-way/durationSeconds__key.csv,Banded counts with primary and complementary suppression
+durationSeconds__keyConfidence,PASS,two-way/durationSeconds__keyConfidence.csv,Banded counts with primary and complementary suppression
+durationSeconds__keyMode,PASS,two-way/durationSeconds__keyMode.csv,Banded counts with primary and complementary suppression
+durationSeconds__lufsIn,PASS,two-way/durationSeconds__lufsIn.csv,Banded counts with primary and complementary suppression
+durationSeconds__lufsOut,PASS,two-way/durationSeconds__lufsOut.csv,Banded counts with primary and complementary suppression
+durationSeconds__peakInDb,PASS,two-way/durationSeconds__peakInDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__peakMethod,PASS,two-way/durationSeconds__peakMethod.csv,Banded counts with primary and complementary suppression
+durationSeconds__peakOutDb,PASS,two-way/durationSeconds__peakOutDb.csv,Banded counts with primary and complementary suppression
+durationSeconds__profile,PASS,two-way/durationSeconds__profile.csv,Banded counts with primary and complementary suppression
+durationSeconds__sampleRate,PASS,two-way/durationSeconds__sampleRate.csv,Banded counts with primary and complementary suppression
+durationSeconds__loudnessChange,PASS,two-way/durationSeconds__loudnessChange.csv,Banded counts with primary and complementary suppression
+durationSeconds__headroom,PASS,two-way/durationSeconds__headroom.csv,Banded counts with primary and complementary suppression
+durationSeconds__contributorType,PASS,two-way/durationSeconds__contributorType.csv,Banded counts with primary and complementary suppression
+gainDb__inputCrestDb,PASS,two-way/gainDb__inputCrestDb.csv,Banded counts with primary and complementary suppression
+gainDb__inputHighMidBalanceDb,PASS,two-way/gainDb__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+gainDb__inputLevelSpreadDb,PASS,two-way/gainDb__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+gainDb__inputLowMidBalanceDb,PASS,two-way/gainDb__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+gainDb__inputNearClipPercent,PASS,two-way/gainDb__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+gainDb__inputRmsDbfs,PASS,two-way/gainDb__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+gainDb__inputSamplePeakDbfs,PASS,two-way/gainDb__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+gainDb__inputStereoCorrelation,PASS,two-way/gainDb__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+gainDb__inputStereoSideToMidDb,PASS,two-way/gainDb__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+gainDb__key,PASS,two-way/gainDb__key.csv,Banded counts with primary and complementary suppression
+gainDb__keyConfidence,PASS,two-way/gainDb__keyConfidence.csv,Banded counts with primary and complementary suppression
+gainDb__keyMode,PASS,two-way/gainDb__keyMode.csv,Banded counts with primary and complementary suppression
+gainDb__lufsIn,PASS,two-way/gainDb__lufsIn.csv,Banded counts with primary and complementary suppression
+gainDb__lufsOut,PASS,two-way/gainDb__lufsOut.csv,Banded counts with primary and complementary suppression
+gainDb__peakInDb,PASS,two-way/gainDb__peakInDb.csv,Banded counts with primary and complementary suppression
+gainDb__peakMethod,PASS,two-way/gainDb__peakMethod.csv,Banded counts with primary and complementary suppression
+gainDb__peakOutDb,PASS,two-way/gainDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+gainDb__profile,PASS,two-way/gainDb__profile.csv,Banded counts with primary and complementary suppression
+gainDb__sampleRate,PASS,two-way/gainDb__sampleRate.csv,Banded counts with primary and complementary suppression
+gainDb__loudnessChange,PASS,two-way/gainDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+gainDb__headroom,PASS,two-way/gainDb__headroom.csv,Banded counts with primary and complementary suppression
+gainDb__contributorType,PASS,two-way/gainDb__contributorType.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputHighMidBalanceDb,PASS,two-way/inputCrestDb__inputHighMidBalanceDb.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputLevelSpreadDb,PASS,two-way/inputCrestDb__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputLowMidBalanceDb,PASS,two-way/inputCrestDb__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputNearClipPercent,PASS,two-way/inputCrestDb__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputRmsDbfs,PASS,two-way/inputCrestDb__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputSamplePeakDbfs,PASS,two-way/inputCrestDb__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputStereoCorrelation,PASS,two-way/inputCrestDb__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputCrestDb__inputStereoSideToMidDb,PASS,two-way/inputCrestDb__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputCrestDb__key,PASS,two-way/inputCrestDb__key.csv,Banded counts with primary and complementary suppression
+inputCrestDb__keyConfidence,PASS,two-way/inputCrestDb__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputCrestDb__keyMode,PASS,two-way/inputCrestDb__keyMode.csv,Banded counts with primary and complementary suppression
+inputCrestDb__lufsIn,PASS,two-way/inputCrestDb__lufsIn.csv,Banded counts with primary and complementary suppression
+inputCrestDb__lufsOut,PASS,two-way/inputCrestDb__lufsOut.csv,Banded counts with primary and complementary suppression
+inputCrestDb__peakInDb,PASS,two-way/inputCrestDb__peakInDb.csv,Banded counts with primary and complementary suppression
+inputCrestDb__peakMethod,PASS,two-way/inputCrestDb__peakMethod.csv,Banded counts with primary and complementary suppression
+inputCrestDb__peakOutDb,PASS,two-way/inputCrestDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputCrestDb__profile,PASS,two-way/inputCrestDb__profile.csv,Banded counts with primary and complementary suppression
+inputCrestDb__sampleRate,PASS,two-way/inputCrestDb__sampleRate.csv,Banded counts with primary and complementary suppression
+inputCrestDb__loudnessChange,PASS,two-way/inputCrestDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputCrestDb__headroom,PASS,two-way/inputCrestDb__headroom.csv,Banded counts with primary and complementary suppression
+inputCrestDb__contributorType,PASS,two-way/inputCrestDb__contributorType.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputLevelSpreadDb,PASS,two-way/inputHighMidBalanceDb__inputLevelSpreadDb.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputLowMidBalanceDb,PASS,two-way/inputHighMidBalanceDb__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputNearClipPercent,PASS,two-way/inputHighMidBalanceDb__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputRmsDbfs,PASS,two-way/inputHighMidBalanceDb__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputSamplePeakDbfs,PASS,two-way/inputHighMidBalanceDb__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputStereoCorrelation,PASS,two-way/inputHighMidBalanceDb__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__inputStereoSideToMidDb,PASS,two-way/inputHighMidBalanceDb__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__key,PASS,two-way/inputHighMidBalanceDb__key.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__keyConfidence,PASS,two-way/inputHighMidBalanceDb__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__keyMode,PASS,two-way/inputHighMidBalanceDb__keyMode.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__lufsIn,PASS,two-way/inputHighMidBalanceDb__lufsIn.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__lufsOut,PASS,two-way/inputHighMidBalanceDb__lufsOut.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__peakInDb,PASS,two-way/inputHighMidBalanceDb__peakInDb.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__peakMethod,PASS,two-way/inputHighMidBalanceDb__peakMethod.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__peakOutDb,PASS,two-way/inputHighMidBalanceDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__profile,PASS,two-way/inputHighMidBalanceDb__profile.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__sampleRate,PASS,two-way/inputHighMidBalanceDb__sampleRate.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__loudnessChange,PASS,two-way/inputHighMidBalanceDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__headroom,PASS,two-way/inputHighMidBalanceDb__headroom.csv,Banded counts with primary and complementary suppression
+inputHighMidBalanceDb__contributorType,PASS,two-way/inputHighMidBalanceDb__contributorType.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__inputLowMidBalanceDb,PASS,two-way/inputLevelSpreadDb__inputLowMidBalanceDb.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__inputNearClipPercent,PASS,two-way/inputLevelSpreadDb__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__inputRmsDbfs,PASS,two-way/inputLevelSpreadDb__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__inputSamplePeakDbfs,PASS,two-way/inputLevelSpreadDb__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__inputStereoCorrelation,PASS,two-way/inputLevelSpreadDb__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__inputStereoSideToMidDb,PASS,two-way/inputLevelSpreadDb__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__key,PASS,two-way/inputLevelSpreadDb__key.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__keyConfidence,PASS,two-way/inputLevelSpreadDb__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__keyMode,PASS,two-way/inputLevelSpreadDb__keyMode.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__lufsIn,PASS,two-way/inputLevelSpreadDb__lufsIn.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__lufsOut,PASS,two-way/inputLevelSpreadDb__lufsOut.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__peakInDb,PASS,two-way/inputLevelSpreadDb__peakInDb.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__peakMethod,PASS,two-way/inputLevelSpreadDb__peakMethod.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__peakOutDb,PASS,two-way/inputLevelSpreadDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__profile,PASS,two-way/inputLevelSpreadDb__profile.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__sampleRate,PASS,two-way/inputLevelSpreadDb__sampleRate.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__loudnessChange,PASS,two-way/inputLevelSpreadDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__headroom,PASS,two-way/inputLevelSpreadDb__headroom.csv,Banded counts with primary and complementary suppression
+inputLevelSpreadDb__contributorType,PASS,two-way/inputLevelSpreadDb__contributorType.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__inputNearClipPercent,PASS,two-way/inputLowMidBalanceDb__inputNearClipPercent.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__inputRmsDbfs,PASS,two-way/inputLowMidBalanceDb__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__inputSamplePeakDbfs,PASS,two-way/inputLowMidBalanceDb__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__inputStereoCorrelation,PASS,two-way/inputLowMidBalanceDb__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__inputStereoSideToMidDb,PASS,two-way/inputLowMidBalanceDb__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__key,PASS,two-way/inputLowMidBalanceDb__key.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__keyConfidence,PASS,two-way/inputLowMidBalanceDb__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__keyMode,PASS,two-way/inputLowMidBalanceDb__keyMode.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__lufsIn,PASS,two-way/inputLowMidBalanceDb__lufsIn.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__lufsOut,PASS,two-way/inputLowMidBalanceDb__lufsOut.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__peakInDb,PASS,two-way/inputLowMidBalanceDb__peakInDb.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__peakMethod,PASS,two-way/inputLowMidBalanceDb__peakMethod.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__peakOutDb,PASS,two-way/inputLowMidBalanceDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__profile,PASS,two-way/inputLowMidBalanceDb__profile.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__sampleRate,PASS,two-way/inputLowMidBalanceDb__sampleRate.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__loudnessChange,PASS,two-way/inputLowMidBalanceDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__headroom,PASS,two-way/inputLowMidBalanceDb__headroom.csv,Banded counts with primary and complementary suppression
+inputLowMidBalanceDb__contributorType,PASS,two-way/inputLowMidBalanceDb__contributorType.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__inputRmsDbfs,PASS,two-way/inputNearClipPercent__inputRmsDbfs.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__inputSamplePeakDbfs,PASS,two-way/inputNearClipPercent__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__inputStereoCorrelation,PASS,two-way/inputNearClipPercent__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__inputStereoSideToMidDb,PASS,two-way/inputNearClipPercent__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__key,PASS,two-way/inputNearClipPercent__key.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__keyConfidence,PASS,two-way/inputNearClipPercent__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__keyMode,PASS,two-way/inputNearClipPercent__keyMode.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__lufsIn,PASS,two-way/inputNearClipPercent__lufsIn.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__lufsOut,PASS,two-way/inputNearClipPercent__lufsOut.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__peakInDb,PASS,two-way/inputNearClipPercent__peakInDb.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__peakMethod,PASS,two-way/inputNearClipPercent__peakMethod.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__peakOutDb,PASS,two-way/inputNearClipPercent__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__profile,PASS,two-way/inputNearClipPercent__profile.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__sampleRate,PASS,two-way/inputNearClipPercent__sampleRate.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__loudnessChange,PASS,two-way/inputNearClipPercent__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__headroom,PASS,two-way/inputNearClipPercent__headroom.csv,Banded counts with primary and complementary suppression
+inputNearClipPercent__contributorType,PASS,two-way/inputNearClipPercent__contributorType.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__inputSamplePeakDbfs,PASS,two-way/inputRmsDbfs__inputSamplePeakDbfs.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__inputStereoCorrelation,PASS,two-way/inputRmsDbfs__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__inputStereoSideToMidDb,PASS,two-way/inputRmsDbfs__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__key,PASS,two-way/inputRmsDbfs__key.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__keyConfidence,PASS,two-way/inputRmsDbfs__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__keyMode,PASS,two-way/inputRmsDbfs__keyMode.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__lufsIn,PASS,two-way/inputRmsDbfs__lufsIn.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__lufsOut,PASS,two-way/inputRmsDbfs__lufsOut.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__peakInDb,PASS,two-way/inputRmsDbfs__peakInDb.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__peakMethod,PASS,two-way/inputRmsDbfs__peakMethod.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__peakOutDb,PASS,two-way/inputRmsDbfs__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__profile,PASS,two-way/inputRmsDbfs__profile.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__sampleRate,PASS,two-way/inputRmsDbfs__sampleRate.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__loudnessChange,PASS,two-way/inputRmsDbfs__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__headroom,PASS,two-way/inputRmsDbfs__headroom.csv,Banded counts with primary and complementary suppression
+inputRmsDbfs__contributorType,PASS,two-way/inputRmsDbfs__contributorType.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__inputStereoCorrelation,PASS,two-way/inputSamplePeakDbfs__inputStereoCorrelation.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__inputStereoSideToMidDb,PASS,two-way/inputSamplePeakDbfs__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__key,PASS,two-way/inputSamplePeakDbfs__key.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__keyConfidence,PASS,two-way/inputSamplePeakDbfs__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__keyMode,PASS,two-way/inputSamplePeakDbfs__keyMode.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__lufsIn,PASS,two-way/inputSamplePeakDbfs__lufsIn.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__lufsOut,PASS,two-way/inputSamplePeakDbfs__lufsOut.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__peakInDb,PASS,two-way/inputSamplePeakDbfs__peakInDb.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__peakMethod,PASS,two-way/inputSamplePeakDbfs__peakMethod.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__peakOutDb,PASS,two-way/inputSamplePeakDbfs__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__profile,PASS,two-way/inputSamplePeakDbfs__profile.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__sampleRate,PASS,two-way/inputSamplePeakDbfs__sampleRate.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__loudnessChange,PASS,two-way/inputSamplePeakDbfs__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__headroom,PASS,two-way/inputSamplePeakDbfs__headroom.csv,Banded counts with primary and complementary suppression
+inputSamplePeakDbfs__contributorType,PASS,two-way/inputSamplePeakDbfs__contributorType.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__inputStereoSideToMidDb,PASS,two-way/inputStereoCorrelation__inputStereoSideToMidDb.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__key,PASS,two-way/inputStereoCorrelation__key.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__keyConfidence,PASS,two-way/inputStereoCorrelation__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__keyMode,PASS,two-way/inputStereoCorrelation__keyMode.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__lufsIn,PASS,two-way/inputStereoCorrelation__lufsIn.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__lufsOut,PASS,two-way/inputStereoCorrelation__lufsOut.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__peakInDb,PASS,two-way/inputStereoCorrelation__peakInDb.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__peakMethod,PASS,two-way/inputStereoCorrelation__peakMethod.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__peakOutDb,PASS,two-way/inputStereoCorrelation__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__profile,PASS,two-way/inputStereoCorrelation__profile.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__sampleRate,PASS,two-way/inputStereoCorrelation__sampleRate.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__loudnessChange,PASS,two-way/inputStereoCorrelation__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__headroom,PASS,two-way/inputStereoCorrelation__headroom.csv,Banded counts with primary and complementary suppression
+inputStereoCorrelation__contributorType,PASS,two-way/inputStereoCorrelation__contributorType.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__key,PASS,two-way/inputStereoSideToMidDb__key.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__keyConfidence,PASS,two-way/inputStereoSideToMidDb__keyConfidence.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__keyMode,PASS,two-way/inputStereoSideToMidDb__keyMode.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__lufsIn,PASS,two-way/inputStereoSideToMidDb__lufsIn.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__lufsOut,PASS,two-way/inputStereoSideToMidDb__lufsOut.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__peakInDb,PASS,two-way/inputStereoSideToMidDb__peakInDb.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__peakMethod,PASS,two-way/inputStereoSideToMidDb__peakMethod.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__peakOutDb,PASS,two-way/inputStereoSideToMidDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__profile,PASS,two-way/inputStereoSideToMidDb__profile.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__sampleRate,PASS,two-way/inputStereoSideToMidDb__sampleRate.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__loudnessChange,PASS,two-way/inputStereoSideToMidDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__headroom,PASS,two-way/inputStereoSideToMidDb__headroom.csv,Banded counts with primary and complementary suppression
+inputStereoSideToMidDb__contributorType,PASS,two-way/inputStereoSideToMidDb__contributorType.csv,Banded counts with primary and complementary suppression
+key__keyConfidence,PASS,two-way/key__keyConfidence.csv,Banded counts with primary and complementary suppression
+key__keyMode,PASS,two-way/key__keyMode.csv,Banded counts with primary and complementary suppression
+key__lufsIn,PASS,two-way/key__lufsIn.csv,Banded counts with primary and complementary suppression
+key__lufsOut,PASS,two-way/key__lufsOut.csv,Banded counts with primary and complementary suppression
+key__peakInDb,PASS,two-way/key__peakInDb.csv,Banded counts with primary and complementary suppression
+key__peakMethod,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+key__peakOutDb,PASS,two-way/key__peakOutDb.csv,Banded counts with primary and complementary suppression
+key__profile,PASS,two-way/key__profile.csv,Banded counts with primary and complementary suppression
+key__sampleRate,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+key__loudnessChange,PASS,two-way/key__loudnessChange.csv,Banded counts with primary and complementary suppression
+key__headroom,PASS,two-way/key__headroom.csv,Banded counts with primary and complementary suppression
+key__contributorType,PASS,two-way/key__contributorType.csv,Banded counts with primary and complementary suppression
+keyConfidence__keyMode,PASS,two-way/keyConfidence__keyMode.csv,Banded counts with primary and complementary suppression
+keyConfidence__lufsIn,PASS,two-way/keyConfidence__lufsIn.csv,Banded counts with primary and complementary suppression
+keyConfidence__lufsOut,PASS,two-way/keyConfidence__lufsOut.csv,Banded counts with primary and complementary suppression
+keyConfidence__peakInDb,PASS,two-way/keyConfidence__peakInDb.csv,Banded counts with primary and complementary suppression
+keyConfidence__peakMethod,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+keyConfidence__peakOutDb,PASS,two-way/keyConfidence__peakOutDb.csv,Banded counts with primary and complementary suppression
+keyConfidence__profile,PASS,two-way/keyConfidence__profile.csv,Banded counts with primary and complementary suppression
+keyConfidence__sampleRate,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+keyConfidence__loudnessChange,PASS,two-way/keyConfidence__loudnessChange.csv,Banded counts with primary and complementary suppression
+keyConfidence__headroom,PASS,two-way/keyConfidence__headroom.csv,Banded counts with primary and complementary suppression
+keyConfidence__contributorType,PASS,two-way/keyConfidence__contributorType.csv,Banded counts with primary and complementary suppression
+keyMode__lufsIn,PASS,two-way/keyMode__lufsIn.csv,Banded counts with primary and complementary suppression
+keyMode__lufsOut,PASS,two-way/keyMode__lufsOut.csv,Banded counts with primary and complementary suppression
+keyMode__peakInDb,PASS,two-way/keyMode__peakInDb.csv,Banded counts with primary and complementary suppression
+keyMode__peakMethod,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+keyMode__peakOutDb,PASS,two-way/keyMode__peakOutDb.csv,Banded counts with primary and complementary suppression
+keyMode__profile,PASS,two-way/keyMode__profile.csv,Banded counts with primary and complementary suppression
+keyMode__sampleRate,SKIPPED,,"Technical subgroups of the small, filtered key sample would be misleading. Key coverage and technical distributions are supplied."
+keyMode__loudnessChange,PASS,two-way/keyMode__loudnessChange.csv,Banded counts with primary and complementary suppression
+keyMode__headroom,PASS,two-way/keyMode__headroom.csv,Banded counts with primary and complementary suppression
+keyMode__contributorType,PASS,two-way/keyMode__contributorType.csv,Banded counts with primary and complementary suppression
+lufsIn__lufsOut,PASS,two-way/lufsIn__lufsOut.csv,Banded counts with primary and complementary suppression
+lufsIn__peakInDb,PASS,two-way/lufsIn__peakInDb.csv,Banded counts with primary and complementary suppression
+lufsIn__peakMethod,PASS,two-way/lufsIn__peakMethod.csv,Banded counts with primary and complementary suppression
+lufsIn__peakOutDb,PASS,two-way/lufsIn__peakOutDb.csv,Banded counts with primary and complementary suppression
+lufsIn__profile,PASS,two-way/lufsIn__profile.csv,Banded counts with primary and complementary suppression
+lufsIn__sampleRate,PASS,two-way/lufsIn__sampleRate.csv,Banded counts with primary and complementary suppression
+lufsIn__loudnessChange,PASS,two-way/lufsIn__loudnessChange.csv,Banded counts with primary and complementary suppression
+lufsIn__headroom,PASS,two-way/lufsIn__headroom.csv,Banded counts with primary and complementary suppression
+lufsIn__contributorType,PASS,two-way/lufsIn__contributorType.csv,Banded counts with primary and complementary suppression
+lufsOut__peakInDb,PASS,two-way/lufsOut__peakInDb.csv,Banded counts with primary and complementary suppression
+lufsOut__peakMethod,PASS,two-way/lufsOut__peakMethod.csv,Banded counts with primary and complementary suppression
+lufsOut__peakOutDb,PASS,two-way/lufsOut__peakOutDb.csv,Banded counts with primary and complementary suppression
+lufsOut__profile,PASS,two-way/lufsOut__profile.csv,Banded counts with primary and complementary suppression
+lufsOut__sampleRate,PASS,two-way/lufsOut__sampleRate.csv,Banded counts with primary and complementary suppression
+lufsOut__loudnessChange,PASS,two-way/lufsOut__loudnessChange.csv,Banded counts with primary and complementary suppression
+lufsOut__headroom,PASS,two-way/lufsOut__headroom.csv,Banded counts with primary and complementary suppression
+lufsOut__contributorType,PASS,two-way/lufsOut__contributorType.csv,Banded counts with primary and complementary suppression
+peakInDb__peakMethod,PASS,two-way/peakInDb__peakMethod.csv,Banded counts with primary and complementary suppression
+peakInDb__peakOutDb,PASS,two-way/peakInDb__peakOutDb.csv,Banded counts with primary and complementary suppression
+peakInDb__profile,PASS,two-way/peakInDb__profile.csv,Banded counts with primary and complementary suppression
+peakInDb__sampleRate,PASS,two-way/peakInDb__sampleRate.csv,Banded counts with primary and complementary suppression
+peakInDb__loudnessChange,PASS,two-way/peakInDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+peakInDb__headroom,SKIPPED,,Headroom is the negative of input true peak on tagged rows. The pair duplicates that relationship.
+peakInDb__contributorType,PASS,two-way/peakInDb__contributorType.csv,Banded counts with primary and complementary suppression
+peakMethod__peakOutDb,PASS,two-way/peakMethod__peakOutDb.csv,Banded counts with primary and complementary suppression
+peakMethod__profile,PASS,two-way/peakMethod__profile.csv,Banded counts with primary and complementary suppression
+peakMethod__sampleRate,SKIPPED,,Two instrumentation fields with no independent musical interpretation. One-way coverage is supplied.
+peakMethod__loudnessChange,PASS,two-way/peakMethod__loudnessChange.csv,Banded counts with primary and complementary suppression
+peakMethod__headroom,PASS,two-way/peakMethod__headroom.csv,Banded counts with primary and complementary suppression
+peakMethod__contributorType,FLAGGED,two-way/peakMethod__contributorType.csv,All cells withheld for privacy
+peakOutDb__profile,PASS,two-way/peakOutDb__profile.csv,Banded counts with primary and complementary suppression
+peakOutDb__sampleRate,PASS,two-way/peakOutDb__sampleRate.csv,Banded counts with primary and complementary suppression
+peakOutDb__loudnessChange,PASS,two-way/peakOutDb__loudnessChange.csv,Banded counts with primary and complementary suppression
+peakOutDb__headroom,PASS,two-way/peakOutDb__headroom.csv,Banded counts with primary and complementary suppression
+peakOutDb__contributorType,PASS,two-way/peakOutDb__contributorType.csv,Banded counts with primary and complementary suppression
+profile__sampleRate,PASS,two-way/profile__sampleRate.csv,Banded counts with primary and complementary suppression
+profile__loudnessChange,PASS,two-way/profile__loudnessChange.csv,Banded counts with primary and complementary suppression
+profile__headroom,PASS,two-way/profile__headroom.csv,Banded counts with primary and complementary suppression
+profile__contributorType,PASS,two-way/profile__contributorType.csv,Banded counts with primary and complementary suppression
+sampleRate__loudnessChange,PASS,two-way/sampleRate__loudnessChange.csv,Banded counts with primary and complementary suppression
+sampleRate__headroom,PASS,two-way/sampleRate__headroom.csv,Banded counts with primary and complementary suppression
+sampleRate__contributorType,PASS,two-way/sampleRate__contributorType.csv,Banded counts with primary and complementary suppression
+loudnessChange__headroom,PASS,two-way/loudnessChange__headroom.csv,Banded counts with primary and complementary suppression
+loudnessChange__contributorType,PASS,two-way/loudnessChange__contributorType.csv,Banded counts with primary and complementary suppression
+headroom__contributorType,PASS,two-way/headroom__contributorType.csv,Banded counts with primary and complementary suppression
+lufsIn__destination__profile,PASS,three-way/lufsIn__destination__profile.csv,Banded counts with primary and complementary suppression
+lufsIn__destination__contributorType,PASS,three-way/lufsIn__destination__contributorType.csv,Banded counts with primary and complementary suppression
+lufsIn__profile__contributorType,PASS,three-way/lufsIn__profile__contributorType.csv,Banded counts with primary and complementary suppression
+loudnessChange__destination__profile,PASS,three-way/loudnessChange__destination__profile.csv,Banded counts with primary and complementary suppression
+loudnessChange__destination__contributorType,PASS,three-way/loudnessChange__destination__contributorType.csv,Banded counts with primary and complementary suppression
+loudnessChange__profile__contributorType,PASS,three-way/loudnessChange__profile__contributorType.csv,Banded counts with primary and complementary suppression
+headroom__destination__profile,PASS,three-way/headroom__destination__profile.csv,Banded counts with primary and complementary suppression
+headroom__destination__contributorType,PASS,three-way/headroom__destination__contributorType.csv,Banded counts with primary and complementary suppression
+headroom__profile__contributorType,PASS,three-way/headroom__profile__contributorType.csv,Banded counts with primary and complementary suppression
+destination__profile__contributorType,PASS,three-way/destination__profile__contributorType.csv,Banded counts with primary and complementary suppression

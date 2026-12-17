@@ -1,0 +1,18 @@
+{
+  "dateCutoff": "2026-10-01 through 2026-12-15 America/New_York",
+  "extractedLocalDate": "2026-12-16",
+  "total": 2267,
+  "contributorRecords": 1538,
+  "largestContributorPercentBand": "3% or less",
+  "oneWay": 31,
+  "twoWay": 438,
+  "threeWay": 10,
+  "skipped": 27,
+  "completeSuppression": 3,
+  "counts": {
+    "accountRuns": 363,
+    "guestRuns": 1904,
+    "accounts": 69,
+    "guestIdentifiers": 1469
+  }
+}
